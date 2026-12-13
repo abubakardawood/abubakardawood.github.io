@@ -1,0 +1,77 @@
+
+name: Build and Deploy Academic Website
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build Jekyll website
+        run: bundle exec jekyll build --trace --verbose
+        env:
+          JEKYLL_ENV: production
+
+      - name: Validate generated website
+        run: |
+          echo "Checking generated website files..."
+
+          test -s _site/index.html
+          test -s _site/assets/css/main.css
+          test -s _site/sitemap.xml
+          test -s _site/robots.txt
+          test -s _site/images/profile.jpg
+          test -s _site/googlee9e3c6dd2a947c3a.html
+
+          grep -q "author__avatar" _site/index.html
+          grep -q "ProfilePage" _site/index.html
+
+          echo "All essential website checks passed."
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+
+    needs: build
+
+    steps:
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
