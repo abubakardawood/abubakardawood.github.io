@@ -1,58 +1,59 @@
+
 ---
 permalink: /
-title: ""
-excerpt: ""
+title: "About Me"
+excerpt: "Dr Abu Bakar Dawood – Lecturer in Robotics at UWE Bristol and Bristol Robotics Laboratory."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am a Lecturer in Robotics (Robot Learning) at the University of the West of England (UWE Bristol), based at Bristol Robotics Laboratory (BRL).
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+My research focuses on developing intelligent robotic systems capable of sensing, interpreting, and interacting with complex physical environments. My expertise spans soft robotics, tactile and force sensing, electronic skins, and biomedical robotics, with a particular interest in integrating physical sensing with machine learning and adaptive control.
 
+Before joining UWE Bristol, I was a Postdoctoral Research Associate at Queen Mary University of London (QMUL), where I worked on stiffness sensing technologies for minimally invasive surgery as part of the PALPABLE project.
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+I completed my PhD in Mechanical Engineering (Robotics) at Queen Mary University of London in 2023, investigating soft capacitive and optical sensor skins. I hold a Master's degree in Design and Manufacturing Engineering and a Bachelor's degree in Mechatronics Engineering from the National University of Sciences and Technology (NUST), Pakistan.
 
-# 📝 Publications 
+I am also a Fellow of the Higher Education Academy (FHEA).
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+# Research Interests
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+- Soft Robotics and Intelligent Sensing
+- Tactile and Force Sensing
+- Electronic and Robotic Sensor Skins
+- Medical and Surgical Robotics
+- Robot Learning and Adaptive Control
+- Physical Human-Robot Interaction
+- Intelligent Biohybrid Systems
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+# News
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+- **October 2026:** Joined UWE Bristol and Bristol Robotics Laboratory as a Lecturer in Robotics (Robot Learning).
+- **June 2026:** Awarded Fellowship of the Higher Education Academy (FHEA).
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+# Publications
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+My research publications are available through my [Google Scholar](https://scholar.google.com/citations?user=AzD55VcAAAAJ), [ORCID](https://orcid.org/0000-0002-1800-7919), and [ResearchGate](https://www.researchgate.net/profile/Abu-Bakar-Dawood) profiles.
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+# Prospective Students and Collaborations
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+I am interested in collaborating with researchers from academia and industry across robotics, intelligent sensing, machine learning, and biomedical engineering.
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+I welcome enquiries from prospective undergraduate, Master's, and PhD students interested in pursuing research in these areas.
+
+Please feel free to contact me at [a.dawood@uwe.ac.uk](mailto:a.dawood@uwe.ac.uk).
+
+# Academic Profiles
+
+- [UWE Bristol](https://people.uwe.ac.uk/Person/AbuDawood)
+- [Google Scholar](https://scholar.google.com/citations?user=AzD55VcAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-1800-7919)
+- [ResearchGate](https://www.researchgate.net/profile/Abu-Bakar-Dawood)
+- [LinkedIn](https://www.linkedin.com/in/abubakardawood/)
+- [GitHub](https://github.com/abubakardawood)
+- [X (Twitter)](https://x.com/DawoodAbubakar)
