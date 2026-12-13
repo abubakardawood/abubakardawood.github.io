@@ -27,7 +27,7 @@ author:
   avatar           : "/images/profile.jpg"
   bio              : "Lecturer in Robotics"
   location         : "Bristol, United Kingdom"
-  employer         : "Bristol Robotics Laboratory<br>UWE Bristol"
+  employer: '<span class="author-affiliation">Bristol Robotics Laboratory<br>UWE Bristol</span>'
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=AzD55VcAAAAJ"
   email            : "a.dawood@uwe.ac.uk"
