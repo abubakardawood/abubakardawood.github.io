@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: default
 permalink: /
 title: "About Me"
 excerpt: "Dr Abu Bakar Dawood - Lecturer in Robotics at UWE Bristol and Bristol Robotics Laboratory."
