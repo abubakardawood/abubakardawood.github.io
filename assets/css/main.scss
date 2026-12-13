@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -40,6 +41,11 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+
+/* ==========================================
+   Publication Layout
+   ========================================== */
+
 .paper-box {
     display: flex;
     justify-content: left;
@@ -48,64 +54,57 @@
     flex-wrap: wrap;
     border-bottom: 1px #efefef solid;
     padding: 2em 0 2em 0;
-    
 
-    .paper-box-image{
+    .paper-box-image {
         justify-content: center;
         display: flex;
         width: 100%;
         order: 2;
+
         img {
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
         }
     }
-    
-    .paper-box-text{
+
+    .paper-box-text {
         max-width: 100%;
         order: 1;
     }
-    
+
     @include breakpoint($medium) {
-        .paper-box-image{
+        .paper-box-image {
             justify-content: left;
             min-width: 200px;
             max-width: 40%;
             order: 1;
         }
-        
-        .paper-box-text{
+
+        .paper-box-text {
             justify-content: left;
             padding-left: 2em;
             max-width: 60%;
             order: 2;
         }
-
     }
-
-
 }
 
-$scroll_offset : 2em;
-h1:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
+
+/* ==========================================
+   Navigation Scroll Offset
+   ========================================== */
+
+$scroll_offset: 2em;
+
+h1:before,
+.anchor:before {
+    content: '';
+    display: block;
+    position: relative;
+    width: 0;
+    height: $scroll_offset;
     margin-top: -$scroll_offset;
-}
-
-.badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
-    position: absolute;
-    margin-top: .5em;
-    margin-left: -.5em;
-    color: white;
-    background-color: #00369f;
-    font-size: .8em;
 }
 
 
@@ -117,15 +116,22 @@ $abd-red: #E30613;
 $abd-dark-red: #B80510;
 $abd-charcoal: #262626;
 $abd-grey: #F5F5F5;
+$abd-white: #FFFFFF;
 
-/* General appearance */
+
+/* ==========================================
+   General Appearance
+   ========================================== */
 
 body {
-    background-color: #FFFFFF;
+    background-color: $abd-white;
     color: $abd-charcoal;
 }
 
-/* Hyperlinks */
+
+/* ==========================================
+   Hyperlinks
+   ========================================== */
 
 a {
     color: $abd-dark-red;
@@ -139,19 +145,23 @@ a:hover {
     color: $abd-red;
 }
 
-/* Navigation bar */
+
+/* ==========================================
+   Navigation Bar
+   ========================================== */
 
 .masthead {
     border-top: 4px solid $abd-red;
     border-bottom: 1px solid #E5E5E5;
-    background-color: #FFFFFF;
+    background-color: $abd-white;
 }
 
 .greedy-nav {
-    background-color: #FFFFFF;
+    background-color: $abd-white;
 }
 
-.greedy-nav a {
+.greedy-nav a,
+.greedy-nav a:visited {
     color: $abd-charcoal;
 }
 
@@ -163,15 +173,31 @@ a:hover {
     background: $abd-red;
 }
 
-/* Profile photograph */
+
+/* ==========================================
+   Profile Photograph
+   ========================================== */
 
 .author__avatar img {
-    border: 2px solid $abd-red;
+    width: 160px;
+    height: 160px;
+    max-width: 100%;
+    object-fit: cover;
     border-radius: 50%;
+    border: 2px solid $abd-red;
     padding: 3px;
+    box-sizing: border-box;
 }
 
-/* Profile sidebar */
+
+/* ==========================================
+   Profile Sidebar
+   ========================================== */
+
+.profile_box {
+    max-width: 100%;
+    box-sizing: border-box;
+}
 
 .author__name {
     color: $abd-charcoal;
@@ -182,15 +208,61 @@ a:hover {
     color: #555555;
 }
 
+
+/* Prevent sidebar text overflow */
+
+.author__urls,
+.author__urls li,
+.author__urls li a,
+.author__bio,
+.author__name {
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    max-width: 100%;
+}
+
+
+/* Align multiline affiliation text */
+
+.author__urls li {
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   Academic and Social Media Icons
+   ========================================== */
+
+/* Red Font Awesome and Academicons icons */
+
+.author__urls i,
+.author__urls .fa,
+.author__urls .fas,
+.author__urls .fab,
+.author__urls .far,
+.author__urls .ai,
+.author__urls .svg-inline--fa {
+    color: $abd-red !important;
+}
+
+/* Keep sidebar link text charcoal */
+
+.author__urls a,
+.author__urls a:visited {
+    color: $abd-charcoal;
+}
+
+/* Red sidebar text on hover */
+
 .author__urls a:hover {
     color: $abd-red;
 }
 
-.author__urls i {
-    color: $abd-dark-red;
-}
 
-/* Main content headings */
+/* ==========================================
+   Main Content Headings
+   ========================================== */
 
 .page__title {
     color: $abd-charcoal;
@@ -207,26 +279,41 @@ a:hover {
     color: $abd-charcoal;
 }
 
-/* Publication labels */
+
+/* ==========================================
+   Publication Labels and Badges
+   ========================================== */
 
 .badge {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    position: absolute;
+    margin-top: .5em;
+    margin-left: -.5em;
+    color: $abd-white;
     background-color: $abd-red;
-    color: #FFFFFF;
+    font-size: .8em;
 }
 
-/* Buttons */
+
+/* ==========================================
+   Buttons
+   ========================================== */
 
 .btn--primary {
     background-color: $abd-dark-red;
-    color: #FFFFFF;
+    color: $abd-white;
 }
 
 .btn--primary:hover {
     background-color: $abd-red;
-    color: #FFFFFF;
+    color: $abd-white;
 }
 
-/* Footer */
+
+/* ==========================================
+   Footer
+   ========================================== */
 
 .page__footer {
     background-color: $abd-grey;
@@ -234,14 +321,20 @@ a:hover {
     color: $abd-charcoal;
 }
 
-/* Text selection */
+
+/* ==========================================
+   Text Selection
+   ========================================== */
 
 ::selection {
     background-color: $abd-red;
-    color: #FFFFFF;
+    color: $abd-white;
 }
 
-/* Keyboard accessibility */
+
+/* ==========================================
+   Keyboard Accessibility
+   ========================================== */
 
 a:focus-visible,
 button:focus-visible {
