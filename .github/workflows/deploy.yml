@@ -40,18 +40,57 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Ensure main stylesheet is compiled
+        run: |
+          echo "Checking main stylesheet..."
+
+          if [ -s "_site/assets/css/main.css" ]; then
+            echo "PASS: Jekyll generated main.css."
+          else
+            echo "Jekyll did not generate main.css."
+            echo "Compiling stylesheet explicitly..."
+
+            sudo apt-get update
+            sudo apt-get install -y sassc
+
+            mkdir -p _site/assets/css
+
+            python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          source = Path("assets/css/main.scss")
+          content = source.read_text(encoding="utf-8-sig")
+
+          content = re.sub(
+              r"\A\s*---[ \t]*\r?\n.*?^---[ \t]*\r?\n",
+              "",
+              content,
+              count=1,
+              flags=re.MULTILINE | re.DOTALL
+          )
+
+          Path("/tmp/academic-main.scss").write_text(
+              content,
+              encoding="utf-8"
+          )
+          PY
+
+            sassc \
+              -I _sass \
+              -t compressed \
+              /tmp/academic-main.scss \
+              _site/assets/css/main.css
+
+            test -s _site/assets/css/main.css
+
+            echo "PASS: main.css compiled successfully."
+          fi
+
+          rm -f _site/assets/css/main.scss
+
       - name: Validate generated website
         run: |
-          echo "========================================"
-          echo "SOURCE FILES"
-          echo "========================================"
-
-          echo "Source stylesheets:"
-          find assets/css -type f | sort
-
-          echo "Source layouts:"
-          find _layouts -type f | sort
-
           echo "========================================"
           echo "GENERATED WEBSITE FILES"
           echo "========================================"
@@ -124,7 +163,7 @@ jobs:
             echo "SUCCESS: All essential website checks passed."
           else
             echo "FAILURE: One or more website checks failed."
-            echo "Deployment prevented to avoid publishing a broken website."
+            echo "Deployment prevented."
           fi
 
           exit "$failed"
