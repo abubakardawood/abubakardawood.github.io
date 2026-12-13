@@ -6,10 +6,12 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Lorem ipsum"
-description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
-repository               : "RayeRen/acad-homepage.github.io"
-google_scholar_stats_use_cdn : true
+title: "Dr Abu Bakar Dawood"
+description: "Lecturer in Robotics at UWE Bristol and Bristol Robotics Laboratory. Research in soft robotics, tactile sensing, biomedical robotics, and intelligent robotic systems."
+url: "https://abubakardawood.github.io"
+baseurl: ""
+repository: "abubakardawood/abubakardawood.github.io"
+google_scholar_stats_use_cdn: false
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -21,37 +23,37 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Lorem ipsum"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Lorem ipsum College"
-  location         : "Beijing, China"
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "Lorem@ipsum.com"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
+  name             : "Dr Abu Bakar Dawood"
+  avatar           : "images/profile.jpg"
+  bio              : "Lecturer in Robotics"
+  location         : "Bristol, United Kingdom"
+  employer         : "UWE Bristol | Bristol Robotics Laboratory"
+  pubmed           :
+  googlescholar    : "https://scholar.google.com/citations?user=AzD55VcAAAAJ"
+  email            : "a.dawood@uwe.ac.uk"
+  researchgate     : "https://www.researchgate.net/profile/Abu-Bakar-Dawood"
+  uri              : "https://people.uwe.ac.uk/Person/AbuDawood"
   bitbucket        :
   codepen          :
   dribbble         :
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "abubakardawood"
   google_plus      :
   keybase          :
   instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
+  impactstory      :
   lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
+  linkedin         : "abubakardawood"
+  dblp             :
+  orcid            : "https://orcid.org/0000-0002-1800-7919"
   pinterest        :
   soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
+  stackoverflow    :
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : "DawoodAbubakar"
   vine             :
   weibo            :
   xing             :
