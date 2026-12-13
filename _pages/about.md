@@ -1,8 +1,8 @@
-
 ---
+layout: single
 permalink: /
 title: "About Me"
-excerpt: "Dr Abu Bakar Dawood – Lecturer in Robotics at UWE Bristol and Bristol Robotics Laboratory."
+excerpt: "Dr Abu Bakar Dawood - Lecturer in Robotics at UWE Bristol and Bristol Robotics Laboratory."
 author_profile: true
 redirect_from:
   - /about/
