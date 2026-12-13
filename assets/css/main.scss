@@ -408,3 +408,28 @@ button:focus-visible {
     outline: 2px solid $abd-red;
     outline-offset: 3px;
 }
+
+
+/* Improve sidebar vertical spacing */
+
+.author__content {
+    padding-bottom: 15px;
+}
+
+.author__name {
+    margin-bottom: 0;
+}
+
+.author__urls li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.author__urls .affiliation-row {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.author-affiliation {
+    line-height: 1.5;
+}
