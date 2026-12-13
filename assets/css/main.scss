@@ -340,3 +340,13 @@ button:focus-visible {
     outline: 2px solid $abd-red;
     outline-offset: 3px;
 }
+
+/* Academic affiliation formatting */
+
+.author-affiliation {
+    display: inline-block;
+    font-size: 0.85em;
+    white-space: nowrap;
+    line-height: 1.5;
+    vertical-align: top;
+}
