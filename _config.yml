@@ -27,7 +27,7 @@ author:
   avatar           : "https://abubakardawood.github.io/images/profile.jpg"
   bio              :
   location         : "Bristol, United Kingdom"
-  employer         : '<span class="author-affiliation">Bristol Robotics Laboratory<br>UWE Bristol</span>'
+  employer         : "Bristol Robotics Laboratory<br>UWE Bristol"
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=AzD55VcAAAAJ"
   email            : "a.dawood@uwe.ac.uk"
