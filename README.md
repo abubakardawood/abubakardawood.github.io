@@ -1,5 +1,5 @@
 
-# Dr Abu Bakar Dawood — Academic Website
+# Dr Abu Bakar Dawood
 
 Personal academic and research website of Dr Abu Bakar Dawood, Lecturer in Robotics at the University of the West of England (UWE Bristol), based at Bristol Robotics Laboratory (BRL).
 
