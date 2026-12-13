@@ -350,3 +350,21 @@ button:focus-visible {
     line-height: 1.5;
     vertical-align: top;
 }
+
+/* Simplified academic sidebar */
+
+.author__bio {
+    display: none;
+}
+
+.author__name {
+    margin-bottom: 12px;
+}
+
+.author-affiliation {
+    display: inline-block;
+    font-size: 0.85em;
+    white-space: nowrap;
+    line-height: 1.5;
+    vertical-align: top;
+}
