@@ -107,3 +107,144 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+
+/* ==========================================
+   Abu Bakar Dawood - Personal Academic Theme
+   ========================================== */
+
+$abd-red: #E30613;
+$abd-dark-red: #B80510;
+$abd-charcoal: #262626;
+$abd-grey: #F5F5F5;
+
+/* General appearance */
+
+body {
+    background-color: #FFFFFF;
+    color: $abd-charcoal;
+}
+
+/* Hyperlinks */
+
+a {
+    color: $abd-dark-red;
+}
+
+a:visited {
+    color: $abd-dark-red;
+}
+
+a:hover {
+    color: $abd-red;
+}
+
+/* Navigation bar */
+
+.masthead {
+    border-top: 4px solid $abd-red;
+    border-bottom: 1px solid #E5E5E5;
+    background-color: #FFFFFF;
+}
+
+.greedy-nav {
+    background-color: #FFFFFF;
+}
+
+.greedy-nav a {
+    color: $abd-charcoal;
+}
+
+.greedy-nav a:hover {
+    color: $abd-red;
+}
+
+.greedy-nav .visible-links a:before {
+    background: $abd-red;
+}
+
+/* Profile photograph */
+
+.author__avatar img {
+    border: 2px solid $abd-red;
+    border-radius: 50%;
+    padding: 3px;
+}
+
+/* Profile sidebar */
+
+.author__name {
+    color: $abd-charcoal;
+    font-weight: 700;
+}
+
+.author__bio {
+    color: #555555;
+}
+
+.author__urls a:hover {
+    color: $abd-red;
+}
+
+.author__urls i {
+    color: $abd-dark-red;
+}
+
+/* Main content headings */
+
+.page__title {
+    color: $abd-charcoal;
+}
+
+.page__content h1 {
+    color: $abd-charcoal;
+    border-bottom: 2px solid $abd-red;
+    padding-bottom: 0.3em;
+}
+
+.page__content h2,
+.page__content h3 {
+    color: $abd-charcoal;
+}
+
+/* Publication labels */
+
+.badge {
+    background-color: $abd-red;
+    color: #FFFFFF;
+}
+
+/* Buttons */
+
+.btn--primary {
+    background-color: $abd-dark-red;
+    color: #FFFFFF;
+}
+
+.btn--primary:hover {
+    background-color: $abd-red;
+    color: #FFFFFF;
+}
+
+/* Footer */
+
+.page__footer {
+    background-color: $abd-grey;
+    border-top: 2px solid $abd-red;
+    color: $abd-charcoal;
+}
+
+/* Text selection */
+
+::selection {
+    background-color: $abd-red;
+    color: #FFFFFF;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid $abd-red;
+    outline-offset: 3px;
+}
