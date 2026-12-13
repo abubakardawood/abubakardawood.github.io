@@ -42,19 +42,92 @@ jobs:
 
       - name: Validate generated website
         run: |
-          echo "Checking generated website files..."
+          echo "========================================"
+          echo "SOURCE FILES"
+          echo "========================================"
 
-          test -s _site/index.html
-          test -s _site/assets/css/main.css
-          test -s _site/sitemap.xml
-          test -s _site/robots.txt
-          test -s _site/images/profile.jpg
-          test -s _site/googlee9e3c6dd2a947c3a.html
+          echo "Source stylesheets:"
+          find assets/css -type f | sort
 
-          grep -q "author__avatar" _site/index.html
-          grep -q "ProfilePage" _site/index.html
+          echo "Source layouts:"
+          find _layouts -type f | sort
 
-          echo "All essential website checks passed."
+          echo "========================================"
+          echo "GENERATED WEBSITE FILES"
+          echo "========================================"
+
+          find _site -type f | sort
+
+          echo "========================================"
+          echo "VALIDATION RESULTS"
+          echo "========================================"
+
+          failed=0
+
+          for file in \
+            "_site/index.html" \
+            "_site/assets/css/main.css" \
+            "_site/sitemap.xml" \
+            "_site/robots.txt" \
+            "_site/images/profile.jpg" \
+            "_site/googlee9e3c6dd2a947c3a.html"
+          do
+            if [ -s "$file" ]; then
+              echo "PASS: $file"
+            else
+              echo "FAIL: $file is missing or empty"
+              failed=1
+            fi
+          done
+
+          echo "========================================"
+          echo "HOMEPAGE VALIDATION"
+          echo "========================================"
+
+          if grep -q "author__avatar" _site/index.html; then
+            echo "PASS: Academic sidebar detected"
+          else
+            echo "FAIL: Academic sidebar missing"
+            failed=1
+          fi
+
+          if grep -q "ProfilePage" _site/index.html; then
+            echo "PASS: Google structured data detected"
+          else
+            echo "FAIL: Google structured data missing"
+            failed=1
+          fi
+
+          if grep -q "assets/css/main.css" _site/index.html; then
+            echo "PASS: Main stylesheet reference detected"
+          else
+            echo "FAIL: Main stylesheet reference missing"
+            failed=1
+          fi
+
+          echo "========================================"
+          echo "SITEMAP CONTENTS"
+          echo "========================================"
+
+          if [ -f "_site/sitemap.xml" ]; then
+            cat _site/sitemap.xml
+          else
+            echo "Sitemap file not found."
+          fi
+
+          echo ""
+          echo "========================================"
+          echo "FINAL BUILD VALIDATION STATUS"
+          echo "========================================"
+
+          if [ "$failed" -eq 0 ]; then
+            echo "SUCCESS: All essential website checks passed."
+          else
+            echo "FAILURE: One or more website checks failed."
+            echo "Deployment prevented to avoid publishing a broken website."
+          fi
+
+          exit "$failed"
 
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
