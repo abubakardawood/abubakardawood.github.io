@@ -24,10 +24,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Dr Abu Bakar Dawood"
-  avatar           : "/images/profile.jpg"
-  bio              : "Lecturer in Robotics"
+  avatar           : "https://abubakardawood.github.io/images/profile.jpg"
+  bio              :
   location         : "Bristol, United Kingdom"
-  employer: '<span class="author-affiliation">Bristol Robotics Laboratory<br>UWE Bristol</span>'
+  employer         : '<span class="author-affiliation">Bristol Robotics Laboratory<br>UWE Bristol</span>'
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=AzD55VcAAAAJ"
   email            : "a.dawood@uwe.ac.uk"
