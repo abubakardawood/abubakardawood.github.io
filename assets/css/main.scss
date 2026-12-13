@@ -1,5 +1,6 @@
 
 ---
+# Main stylesheet - processed by Jekyll
 ---
 
 /*
@@ -10,6 +11,10 @@
  *  - https://twitter.com/mmistakes
  *
 */
+
+/* ==========================================
+   Original AcadHomepage Template Imports
+   ========================================== */
 
 @import "vendor/breakpoint/breakpoint";
 @import "variables";
@@ -199,10 +204,16 @@ a:hover {
     box-sizing: border-box;
 }
 
+/* Author name and spacing */
+
+.author__content {
+    padding-bottom: 15px;
+}
+
 .author__name {
     color: $abd-charcoal;
     font-weight: 700;
-    margin-bottom: 12px;
+    margin-bottom: 0;
 }
 
 /* Remove introductory biography */
@@ -223,9 +234,10 @@ a:hover {
     max-width: 100%;
 }
 
-/* General sidebar row spacing */
+/* Consistent vertical spacing */
 
 .author__urls li {
+    margin-bottom: 10px;
     line-height: 1.5;
 }
 
@@ -240,7 +252,8 @@ a:hover {
     display: flex;
     align-items: flex-start;
     gap: 6px;
-    margin-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
 /* Academic affiliation building icon */
@@ -407,29 +420,4 @@ a:focus-visible,
 button:focus-visible {
     outline: 2px solid $abd-red;
     outline-offset: 3px;
-}
-
-
-/* Improve sidebar vertical spacing */
-
-.author__content {
-    padding-bottom: 15px;
-}
-
-.author__name {
-    margin-bottom: 0;
-}
-
-.author__urls li {
-    margin-bottom: 10px;
-    line-height: 1.5;
-}
-
-.author__urls .affiliation-row {
-    margin-top: 0;
-    margin-bottom: 10px;
-}
-
-.author-affiliation {
-    line-height: 1.5;
 }
