@@ -1,0 +1,94 @@
+
+<style>
+  .linkedin-feed {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+  }
+
+  .linkedin-post {
+    margin-bottom: 30px;
+  }
+
+  .linkedin-post iframe {
+    display: block;
+    width: 100%;
+    height: 700px;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+  }
+
+  .linkedin-original-link {
+    display: block;
+    margin-top: 8px;
+    color: #B80510;
+    font-size: 0.85em;
+    text-decoration: none;
+  }
+
+  .linkedin-original-link:hover {
+    color: #E30613;
+    text-decoration: underline;
+  }
+
+  @media screen and (max-width: 600px) {
+    .linkedin-post iframe {
+      height: 750px;
+    }
+  }
+</style>
+
+{% assign post_limit = include.limit | default: site.data.linkedin_links.size %}
+
+<div class="linkedin-feed">
+
+  {% for link in site.data.linkedin_links limit:post_limit %}
+
+    {% assign clean_link = link | split: '?' | first %}
+    {% assign embed_url = "" %}
+
+    {% if clean_link contains 'https://www.linkedin.com/embed/feed/update/' %}
+
+      {% assign embed_url = clean_link %}
+
+    {% elsif clean_link contains 'https://www.linkedin.com/feed/update/' %}
+
+      {% assign embed_url = clean_link | replace_first: '/feed/update/', '/embed/feed/update/' %}
+
+    {% elsif clean_link contains 'https://www.linkedin.com/posts/' and clean_link contains '-activity-' %}
+
+      {% assign post_id = clean_link | split: '-activity-' | last | split: '-' | first | split: '/' | first %}
+
+      {% assign embed_url = 'https://www.linkedin.com/embed/feed/update/urn:li:activity:' | append: post_id %}
+
+    {% endif %}
+
+    <div class="linkedin-post">
+
+      {% if embed_url != "" %}
+
+        <iframe
+          src="{{ embed_url | escape }}"
+          title="LinkedIn post {{ forloop.index }}"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+
+      {% endif %}
+
+      <a class="linkedin-original-link"
+         href="{{ clean_link | escape }}"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        View post on LinkedIn &#8599;
+
+      </a>
+
+    </div>
+
+  {% endfor %}
+
+</div>
