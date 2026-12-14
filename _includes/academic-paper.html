@@ -1,0 +1,5 @@
+{% assign paper = site.data.academic_publications | where: 'id', include.id | first %}
+{% if paper %}
+<p><a href="{{ paper.url | escape }}"><strong>{{ paper.title | escape }}</strong></a><br>
+<span class="abd-meta">{{ paper.authors | escape }} · {{ paper.year }}{% if paper.venue %} · {{ paper.venue | escape }}{% endif %}</span></p>
+{% endif %}

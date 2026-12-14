@@ -1,0 +1,21 @@
+<aside class="abd-context-sidebar" aria-label="Page navigation">
+  <a class="abd-home-link" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name | escape }} — return to homepage">
+    <img class="abd-home-avatar" src="{{ '/images/profile.jpg' | relative_url }}" alt="" width="112" height="112">
+    <span class="abd-home-name">{{ site.author.name | escape }}<small>Home</small></span>
+  </a>
+  <details class="abd-topic-menu" open>
+    <summary>On this page</summary>
+    <nav aria-label="{{ page.title | escape }} sections">
+      {% for group in page.context_navigation %}
+        <div class="abd-nav-group">
+          <p class="abd-nav-label">{{ group.title | escape }}</p>
+          <ul>
+            {% for link in group.links %}
+              <li><a href="{{ link.url | escape }}">{{ link.title | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </nav>
+  </details>
+</aside>

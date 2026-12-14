@@ -1,0 +1,46 @@
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% assign cache = site.data.publications_cache %}
+{% assign works = cache.works | default: site.data.publication_seed %}
+<section class="pub-dashboard" id="citation-overview">
+  <h2>Citation overview</h2>
+  <p class="pub-muted">Source: OpenAlex. These statistics describe the OpenAlex author record and may differ from Google Scholar.</p>
+  <div class="pub-metrics">
+    <div><strong>{{ cache.metrics.citations | default: '—' }}</strong><span>Citations</span></div>
+    <div><strong>{{ cache.metrics.h_index | default: '—' }}</strong><span>h-index</span></div>
+    <div><strong>{{ cache.metrics.i10_index | default: '—' }}</strong><span>i10-index</span></div>
+  </div>
+  {% if cache.updated_at %}
+  <p class="pub-muted">Last updated: {{ cache.updated_at | escape }}{% if cache.author_url %} · <a href="{{ cache.author_url | escape }}">OpenAlex author record</a>{% endif %}</p>
+  {% else %}
+  <p class="pub-muted">Live statistics will appear after the first successful OpenAlex update. No citation counts have been estimated.</p>
+  {% endif %}
+  {% if cache.annual.size > 0 %}
+  <h3>Citations by year</h3>
+  <div class="pub-chart" role="img" aria-label="Annual citation counts reported by OpenAlex">
+  {% for item in cache.annual %}
+    {% assign bar = item.count | times: 100.0 | divided_by: cache.annual_max %}
+    <div class="pub-chart-row"><span>{{ item.year }}</span><div class="pub-track"><div style="width:{{ bar }}%"></div></div><span>{{ item.count }}</span></div>
+  {% endfor %}
+  </div>
+  {% endif %}
+</section>
+<section id="publication-list" class="pub-list">
+  <h2>Publication list</h2>
+  <p class="pub-muted">{% if cache.updated_at %}{{ works.size }} bibliography records{% else %}{{ works.size }} selected starter records; automatic import pending{% endif %}. Citation counts, where shown, are from OpenAlex.</p>
+  <div class="pub-controls" hidden>
+    <label>Search publications <input id="pub-search" type="search" placeholder="Title, author, venue…"></label>
+    <label>Type <select id="pub-type"><option value="">All types</option>{% assign types = works | map: 'type' | uniq | sort %}{% for kind in types %}<option>{{ kind | escape }}</option>{% endfor %}</select></label>
+    <label>Year <select id="pub-year"><option value="">All years</option>{% assign years = works | map: 'year' | compact | uniq | sort | reverse %}{% for y in years %}<option>{{ y }}</option>{% endfor %}</select></label>
+  </div>
+  <p id="pub-result-count" class="pub-muted" aria-live="polite"></p>
+  {% for p in works %}
+  <article class="pub-record" data-type="{{ p.type | escape }}" data-year="{{ p.year }}">
+    <div class="pub-kicker">{{ p.year | default: 'Undated' }} · {{ p.type | escape }}</div>
+    <h3>{% if p.url and p.url != '' %}<a href="{{ p.url | escape }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3>
+    <p class="pub-authors">{{ p.authors | escape | replace: 'Abu Bakar Dawood', '<strong>Abu Bakar Dawood</strong>' | replace: 'Abu-Bakar Dawood', '<strong>Abu-Bakar Dawood</strong>' }}</p>
+    {% if p.venue and p.venue != '' %}<p class="pub-venue">{{ p.venue | escape }}</p>{% endif %}
+    <div class="pub-links">{% if p.doi and p.doi != '' %}<a href="https://doi.org/{{ p.doi | escape }}">DOI</a><a href="https://api.crossref.org/works/{{ p.doi | escape }}/transform/application/x-bibtex">BibTeX (Crossref)</a>{% endif %}{% if p.pdf and p.pdf != '' %}<a href="{{ p.pdf | escape }}">Open access PDF</a>{% endif %}{% if p.openalex_id and p.openalex_id != '' %}<a href="{{ p.openalex_id | escape }}">OpenAlex</a>{% endif %}{% if p.citations != nil %}<span>{{ p.citations }} citations (OpenAlex)</span>{% endif %}</div>
+  </article>
+  {% endfor %}
+</section>
+<script src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
