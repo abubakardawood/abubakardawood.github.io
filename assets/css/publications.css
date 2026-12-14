@@ -1,0 +1,23 @@
+.pub-muted { color:#555; font-size:.82rem; line-height:1.5; }
+.pub-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; margin:1rem 0; }
+.pub-metrics div { border:1px solid #ddd; border-top:3px solid #E30613; border-radius:6px; padding:.8rem .5rem; text-align:center; }
+.pub-metrics strong { display:block; font-size:clamp(1.2rem,3vw,1.8rem); color:#B80510; font-variant-numeric:tabular-nums; }
+.pub-metrics span { font-size:.8rem; color:#454545; }
+.pub-chart { display:grid; gap:.4rem; margin:1rem 0 1.5rem; }
+.pub-chart-row { display:grid; grid-template-columns:3.5rem minmax(0,1fr) 3rem; align-items:center; gap:.5rem; font-size:.82rem; font-variant-numeric:tabular-nums; }
+.pub-track { background:#f0f0f0; height:.7rem; border-radius:2px; overflow:hidden; }
+.pub-track div { background:#E30613; height:100%; }
+.pub-controls { display:grid; grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr)); gap:.7rem; align-items:end; }
+.pub-controls[hidden],.pub-record[hidden] { display:none!important; }
+.pub-controls label { font-size:.82rem; color:#454545; }
+.pub-controls input,.pub-controls select { display:block; width:100%; min-width:0; margin:.25rem 0 0; padding:.5rem; font-size:.85rem; border:1px solid #ccc; border-radius:4px; background:#fff; color:#262626; }
+.pub-record { padding:1rem 0; border-bottom:1px solid #ddd; overflow-wrap:anywhere; }
+.pub-record h3 { font-size:1rem!important; margin:.25rem 0!important; line-height:1.4; }
+.pub-record h3 a { text-decoration:none; color:#262626; }
+.pub-record h3 a:hover { color:#B80510; text-decoration:underline; }
+.pub-kicker { font-size:.75rem; font-weight:600; color:#B80510; }
+.pub-authors,.pub-venue { font-size:.84rem!important; line-height:1.5; margin:.2rem 0!important; color:#555; }
+.pub-venue { font-style:italic; }
+.pub-links { display:flex; flex-wrap:wrap; gap:.4rem .9rem; margin-top:.5rem; font-size:.78rem; }
+.pub-links span { color:#555; }
+@media(max-width:650px) { .pub-controls {grid-template-columns:1fr 1fr;} .pub-controls label:first-child {grid-column:1/-1;} }
