@@ -114,3 +114,10 @@ Please feel free to contact me at [a.dawood@uwe.ac.uk](mailto:a.dawood@uwe.ac.uk
 - [LinkedIn](https://www.linkedin.com/in/abubakardawood/)
 - [GitHub](https://github.com/abubakardawood)
 - [X (Twitter)](https://x.com/DawoodAbubakar)
+
+
+# Latest News
+
+{% include linkedin-feed.html limit=1 %}
+
+[View all news and updates →](/news/)
