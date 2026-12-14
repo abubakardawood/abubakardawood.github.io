@@ -1,0 +1,307 @@
+{
+  "updated_at": "2026-12-14 18:08 UTC",
+  "author_url": "https://openalex.org/A5048015018",
+  "metrics": {
+    "citations": 126,
+    "h_index": 6,
+    "i10_index": 5
+  },
+  "annual": [
+    {
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "year": 2020,
+      "count": 4
+    },
+    {
+      "year": 2021,
+      "count": 4
+    },
+    {
+      "year": 2022,
+      "count": 14
+    },
+    {
+      "year": 2023,
+      "count": 16
+    },
+    {
+      "year": 2024,
+      "count": 28
+    },
+    {
+      "year": 2025,
+      "count": 23
+    },
+    {
+      "year": 2026,
+      "count": 37
+    }
+  ],
+  "annual_max": 37,
+  "scholar_import_count": 0,
+  "works": [
+    {
+      "title": "A Database of Silicone Phantom Materials for Modeling Human Tissue Mechanics Across Varying Stiffnesses",
+      "authors": "Abu Bakar Dawood, Kaspar A. Althoefer",
+      "year": 2026,
+      "type": "Dataset",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.18651835",
+      "url": "https://doi.org/10.5281/zenodo.18651835",
+      "pdf": "",
+      "openalex_id": "https://openalex.org/W7128955011",
+      "citations": 0,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Layered e-skin for Shear Sensing",
+      "authors": "Qingzheng Cong, Alexis Devillard, Abu Bakar Dawood, Xinxin Zhang, Wen Fan, Neri Niccolò Dei, Cem Suulker, Kaspar A. Althoefer, Etienne Burdet, Dandan Zhang",
+      "year": 2026,
+      "type": "Preprint",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2609.22493",
+      "url": "https://doi.org/10.48550/arxiv.2609.22493",
+      "pdf": "https://arxiv.org/pdf/2609.22493",
+      "openalex_id": "https://openalex.org/W7214032999",
+      "citations": 0,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Magnetic-Based Variable-Stiffness Sensor for Robotic Palpation for Tissue Characterisation in Minimally Invasive Surgery",
+      "authors": "Dalia Osman, Saitarun Nadipineni, Abu Bakar Dawood, Thilina Dulantha Lalitharatne",
+      "year": 2026,
+      "type": "Conference paper",
+      "venue": "Hamlyn Symposium on Medical Robotics (HSMR)",
+      "doi": "10.31256/hsmr26.39",
+      "url": "https://doi.org/10.31256/hsmr26.39",
+      "pdf": "",
+      "openalex_id": "https://openalex.org/W7160114082",
+      "citations": 0,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "id": "palpable-fbg",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "PALPABLE: Real-time soft tissue stiffness detection and mapping using multiplexed fiber Bragg gratings",
+      "authors": "Georgios Violakis, Nikolaos Vardakis, Myrto Inglezou, Ilias Zournatzis, Christos Vasileios Lousis, Zhenyu Zhang, Abu Bakar Dawood, Antonios Porichis, Martin Angelmahr, Kaspar Althoefer, Panagiotis Polygerinos",
+      "venue": "Advanced Robotics Research",
+      "url": "https://uwe-repository.worktribe.com/output/16807383",
+      "doi": "10.1002/adrr.70207",
+      "citations": 0,
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adrr.70207",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W7240093461"
+    },
+    {
+      "id": "optical-ai",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Smart illuminated touch: Integrated AI for improved optical tomography-based soft sensors",
+      "authors": "Abu Bakar Dawood, Jayakshata Prakash Rajalakshmi, Arnab Majumder and Kaspar Althoefer",
+      "venue": "IEEE Sensors Journal",
+      "url": "https://doi.org/10.1109/JSEN.2026.3672393",
+      "doi": "10.1109/jsen.2026.3672393",
+      "citations": 0,
+      "pdf": "https://uwe-repository.worktribe.com/file/16807369/1/Smart%20Illuminated%20Touch%3A%20Integrated%20AI%20for%20Improved%20Optical%20Tomography-Based%20Soft%20Sensors",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W7136374698"
+    },
+    {
+      "id": "eversion",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Efficient manufacturing of steerable eversion robots with integrated pneumatic artificial muscles",
+      "authors": "Thomas Mack, Cem Suulker, Abu Bakar Dawood, Kaspar Althoefer",
+      "venue": "Journal of Manufacturing and Materials Processing",
+      "url": "https://doi.org/10.3390/jmmp9070223",
+      "doi": "10.3390/jmmp9070223",
+      "citations": 6,
+      "pdf": "https://www.mdpi.com/2504-4494/9/7/223/pdf?version=1751359727",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W4411896007"
+    },
+    {
+      "id": "fbg",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Fiber Bragg grating-based tactile sensing tool for minimally invasive surgery",
+      "authors": "Zhenyu Zhang, Georgios Violakis, Abu Bakar Dawood, Ahmad Abdalwareth, Kaspar Althoefer, Panagiotis Polygerinos, Martin Angelmahr and Wolfgang Schade",
+      "url": "https://uwe-repository.worktribe.com/output/16805951",
+      "doi": "10.1117/12.3039246",
+      "citations": 2,
+      "pdf": "https://uwe-repository.worktribe.com/file/16805951/1/Fiber%20Bragg%20grating-based%20tactile%20sensing%20tool%20for%20minimally%20invasive%20surgery",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "venue": "Optical Fibers and Sensors for Medical Diagnostics, Treatment, and Environmental Applications",
+      "openalex_id": "https://openalex.org/W4408678762"
+    },
+    {
+      "title": "Flexible Sensor Foil Based on Polymer Optical Waveguide for Haptic Assessment",
+      "authors": "Zhenyu Zhang, Abu Bakar Dawood, Georgios Violakis, Ahmad Abdalwareth, Günter Flachenecker, Panagiotis Polygerinos, Kaspar A. Althoefer, Martin Angelmahr, Wolfgang Schade",
+      "year": 2025,
+      "type": "Journal article",
+      "venue": "Sensors",
+      "doi": "10.3390/s25226915",
+      "url": "https://doi.org/10.3390/s25226915",
+      "pdf": "https://www.mdpi.com/1424-8220/25/22/6915/pdf?version=1762960822",
+      "openalex_id": "https://openalex.org/W4416228808",
+      "citations": 3,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "id": "abraded-fibre",
+      "year": 2024,
+      "type": "Journal article",
+      "title": "Abraded optical fibre-based dynamic range force sensor for tissue palpation",
+      "authors": "Abu Bakar Dawood, Vamsi Krishna Chavali, Thomas Mack, Zhenyu Zhang, Hareesh Godaba, Martin Angelmahr and Kaspar Althoefer",
+      "venue": "Frontiers in Robotics and AI",
+      "url": "https://doi.org/10.3389/frobt.2024.1489884",
+      "doi": "10.3389/frobt.2024.1489884",
+      "citations": 6,
+      "pdf": "",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W4404219766"
+    },
+    {
+      "title": "Variable Stiffness & Dynamic Force Sensor for Tissue Palpation",
+      "authors": "Abu Bakar Dawood, Zhenyu Zhang, Martin Angelmahr, Alberto Arezzo, Kaspar A. Althoefer",
+      "year": 2024,
+      "type": "Other",
+      "venue": "Lecture notes in computer science",
+      "doi": "10.1007/978-3-031-72059-8_25",
+      "url": "https://doi.org/10.1007/978-3-031-72059-8_25",
+      "pdf": "https://arxiv.org/pdf/2412.10239",
+      "openalex_id": "https://openalex.org/W4405873196",
+      "citations": 0,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "id": "decoupled",
+      "year": 2023,
+      "type": "Conference paper",
+      "title": "Learning decoupled multi-touch force estimation, localization and stretch for soft capacitive e-skin",
+      "authors": "Abu Bakar Dawood, Claudio Coppola, Kaspar Althoefer",
+      "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+      "url": "https://doi.org/10.1109/ICRA48891.2023.10160961",
+      "doi": "10.1109/icra48891.2023.10160961",
+      "citations": 15,
+      "pdf": "https://uwe-repository.worktribe.com/preview/16805943/ICRA__CAPACITIVE_.pdf",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W4383108861"
+    },
+    {
+      "id": "optical-pressure",
+      "year": 2022,
+      "type": "Conference paper",
+      "title": "Real-Time Pressure Estimation and Localisation with Optical Tomography-inspired Soft Skin Sensors",
+      "authors": "Abu Bakar Dawood, Brice Denoun and Kaspar Althoefer",
+      "url": "https://uwe-repository.worktribe.com/output/16805892",
+      "doi": "10.1109/robosoft54090.2022.9762066",
+      "citations": 11,
+      "pdf": "https://uwe-repository.worktribe.com/file/16805892/1/Real-Time%20Pressure%20Estimation%20and%20Localisation%20with%20Optical%20Tomography-inspired%20Soft%20Skin%20Sensors",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "venue": "IEEE International Conference on Soft Robotics (RoboSoft)",
+      "openalex_id": "https://openalex.org/W4225159729"
+    },
+    {
+      "id": "stiff-flop",
+      "year": 2021,
+      "type": "Journal article",
+      "title": "Fusing dexterity and perception for soft robot-assisted minimally invasive surgery: What we learnt from STIFF-FLOP",
+      "authors": "Abu Bakar Dawood, Jan Fras, Faisal Aljaber, Yoav Mintz, Alberto Arezzo, Hareesh Godaba, Kaspar Althoefer",
+      "venue": "Applied Sciences",
+      "url": "https://uwe-repository.worktribe.com/output/16805735",
+      "doi": "10.3390/app11146586",
+      "citations": 35,
+      "pdf": "https://www.mdpi.com/2076-3417/11/14/6586/pdf?version=1626513180",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W3183670676"
+    },
+    {
+      "id": "sceep",
+      "year": 2021,
+      "type": "Journal article",
+      "title": "Silicone-based capacitive e-skin for exteroception and proprioception",
+      "authors": "Abu Bakar Dawood, Hareesh Godaba, Ahmad Ataka and Kaspar Althoefer",
+      "venue": "IEEE Sensors Journal",
+      "url": "https://uwe-repository.worktribe.com/output/16805881",
+      "doi": "10.1109/iros45743.2020.9340945",
+      "citations": 30,
+      "pdf": "https://uwe-repository.worktribe.com/file/16805881/1/Silicone-based%20Capacitive%20E-skin%20for%20Exteroception%20and%20Proprioception",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W3133069434"
+    },
+    {
+      "title": "Silicone Based Capacitive E-Skin Sensor for Soft Surgical Robots",
+      "authors": "Abu Bakar Dawood, Hareesh Godaba, Kaspar A. Althoefer",
+      "year": 2020,
+      "type": "Other",
+      "venue": "Lecture notes in computer science",
+      "doi": "10.1007/978-3-030-63486-5_8",
+      "url": "https://doi.org/10.1007/978-3-030-63486-5_8",
+      "pdf": "",
+      "openalex_id": "https://openalex.org/W3107333710",
+      "citations": 6,
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "id": "modelling",
+      "year": 2019,
+      "type": "Conference paper",
+      "title": "Modelling of a soft sensor for exteroception and proprioception in a pneumatically actuated soft robot",
+      "authors": "Abu Bakar Dawood, Hareesh Godaba, Kaspar Althoefer",
+      "venue": "TAROS",
+      "url": "https://uwe-repository.worktribe.com/output/16805852",
+      "doi": "10.1007/978-3-030-25332-5_9",
+      "citations": 12,
+      "pdf": "https://uwe-repository.worktribe.com/file/16805852/1/Modelling%20of%20a%20soft%20sensor%20for%20exteroception%20and%20proprioception%20in%20a%20pneumatically%20actuated%20soft%20robot",
+      "sources": [
+        "Institutional / publisher record",
+        "OpenAlex"
+      ],
+      "openalex_id": "https://openalex.org/W2959947454"
+    }
+  ]
+}
