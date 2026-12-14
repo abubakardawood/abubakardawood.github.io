@@ -1,0 +1,31 @@
+---
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  {% include head.html %}
+  {% include head/custom.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic-pages.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  {% include browser-upgrade.html %}
+  {% include academic-masthead.html %}
+  <div id="main" role="main"{% if page.context_navigation %} class="abd-context-layout"{% endif %}>
+    {% if page.context_navigation %}
+      {% include academic-sidebar.html %}
+    {% else %}
+      {% include sidebar.html %}
+    {% endif %}
+    <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+      <meta itemprop="headline" content="{{ page.title | escape }}">
+      <div class="page__inner-wrap">
+        <section class="page__content" itemprop="text">{{ content }}</section>
+      </div>
+    </article>
+  </div>
+  <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+  {% include analytics.html %}
+  {% include fetch_google_scholar_stats.html %}
+  <script src="{{ '/assets/js/academic-pages.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>
