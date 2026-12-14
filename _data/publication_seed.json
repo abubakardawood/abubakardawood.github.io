@@ -1,0 +1,150 @@
+[
+  {
+    "id": "palpable-fbg",
+    "year": 2026,
+    "type": "Journal article",
+    "title": "PALPABLE: Real-time soft tissue stiffness detection and mapping using multiplexed fiber Bragg gratings",
+    "authors": "Georgios Violakis, Nikolaos Vardakis, Myrto Inglezou, Ilias Zournatzis, Christos Vasileios Lousis, Zhenyu Zhang, Abu Bakar Dawood, Antonios Porichis, Martin Angelmahr, Kaspar Althoefer, Panagiotis Polygerinos",
+    "venue": "",
+    "url": "https://uwe-repository.worktribe.com/output/16807383",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "optical-ai",
+    "year": 2026,
+    "type": "Journal article",
+    "title": "Smart illuminated touch: Integrated AI for improved optical tomography-based soft sensors",
+    "authors": "Abu Bakar Dawood, Jayakshata Prakash Rajalakshmi, Arnab Majumder and Kaspar Althoefer",
+    "venue": "IEEE Sensors Journal",
+    "url": "https://doi.org/10.1109/JSEN.2026.3672393",
+    "doi": "10.1109/jsen.2026.3672393",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "eversion",
+    "year": 2025,
+    "type": "Journal article",
+    "title": "Efficient manufacturing of steerable eversion robots with integrated pneumatic artificial muscles",
+    "authors": "Thomas Mack, Cem Suulker, Abu Bakar Dawood, Kaspar Althoefer",
+    "venue": "Journal of Manufacturing and Materials Processing",
+    "url": "https://doi.org/10.3390/jmmp9070223",
+    "doi": "10.3390/jmmp9070223",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "fbg",
+    "year": 2025,
+    "type": "Journal article",
+    "title": "Fiber Bragg grating-based tactile sensing tool for minimally invasive surgery",
+    "authors": "Zhenyu Zhang, Georgios Violakis, Abu Bakar Dawood, Ahmad Abdalwareth, Kaspar Althoefer, Panagiotis Polygerinos, Martin Angelmahr and Wolfgang Schade",
+    "url": "https://uwe-repository.worktribe.com/output/16805951",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "abraded-fibre",
+    "year": 2024,
+    "type": "Journal article",
+    "title": "Abraded optical fibre-based dynamic range force sensor for tissue palpation",
+    "authors": "Abu Bakar Dawood, Vamsi Krishna Chavali, Thomas Mack, Zhenyu Zhang, Hareesh Godaba, Martin Angelmahr and Kaspar Althoefer",
+    "venue": "Frontiers in Robotics and AI",
+    "url": "https://doi.org/10.3389/frobt.2024.1489884",
+    "doi": "10.3389/frobt.2024.1489884",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "decoupled",
+    "year": 2023,
+    "type": "Conference paper",
+    "title": "Learning decoupled multi-touch force estimation, localization and stretch for soft capacitive e-skin",
+    "authors": "Abu Bakar Dawood, Claudio Coppola, Kaspar Althoefer",
+    "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+    "url": "https://doi.org/10.1109/ICRA48891.2023.10160961",
+    "doi": "10.1109/icra48891.2023.10160961",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "optical-pressure",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "Real-Time Pressure Estimation and Localisation with Optical Tomography-inspired Soft Skin Sensors",
+    "authors": "Abu Bakar Dawood, Brice Denoun and Kaspar Althoefer",
+    "url": "https://uwe-repository.worktribe.com/output/16805892",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "stiff-flop",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "Fusing dexterity and perception for soft robot-assisted minimally invasive surgery: What we learnt from STIFF-FLOP",
+    "authors": "Abu Bakar Dawood, Jan Fras, Faisal Aljaber, Yoav Mintz, Alberto Arezzo, Hareesh Godaba, Kaspar Althoefer",
+    "venue": "",
+    "url": "https://uwe-repository.worktribe.com/output/16805735",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "sceep",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "Silicone-based capacitive e-skin for exteroception and proprioception",
+    "authors": "Abu Bakar Dawood, Hareesh Godaba, Ahmad Ataka and Kaspar Althoefer",
+    "venue": "IEEE Sensors Journal",
+    "url": "https://uwe-repository.worktribe.com/output/16805881",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "modelling",
+    "year": 2019,
+    "type": "Conference paper",
+    "title": "Modelling of a soft sensor for exteroception and proprioception in a pneumatically actuated soft robot",
+    "authors": "Abu Bakar Dawood, Hareesh Godaba, Kaspar Althoefer",
+    "venue": "TAROS",
+    "url": "https://uwe-repository.worktribe.com/output/16805852",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  }
+]

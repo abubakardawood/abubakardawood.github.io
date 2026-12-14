@@ -1,0 +1,34 @@
+- id: sceep
+  year: 2021
+  type: Journal article
+  title: Silicone-based capacitive e-skin for exteroception and proprioception
+  authors: Abu Bakar Dawood, Hareesh Godaba, Ahmad Ataka and Kaspar Althoefer
+  venue: IEEE Sensors Journal
+  url: https://uwe-repository.worktribe.com/output/16805881
+- id: optical-ai
+  year: 2026
+  type: Journal article
+  title: 'Smart illuminated touch: Integrated AI for improved optical tomography-based soft sensors'
+  authors: Abu Bakar Dawood, Jayakshata Prakash Rajalakshmi, Arnab Majumder and Kaspar Althoefer
+  venue: IEEE Sensors Journal
+  url: https://doi.org/10.1109/JSEN.2026.3672393
+- id: optical-pressure
+  year: 2022
+  type: Conference paper
+  title: Real-Time Pressure Estimation and Localisation with Optical Tomography-inspired Soft Skin Sensors
+  authors: Abu Bakar Dawood, Brice Denoun and Kaspar Althoefer
+  url: https://uwe-repository.worktribe.com/output/16805892
+- id: abraded-fibre
+  year: 2024
+  type: Journal article
+  title: Abraded optical fibre-based dynamic range force sensor for tissue palpation
+  authors: Abu Bakar Dawood, Vamsi Krishna Chavali, Thomas Mack, Zhenyu Zhang, Hareesh Godaba, Martin Angelmahr and Kaspar Althoefer
+  venue: Frontiers in Robotics and AI
+  url: https://doi.org/10.3389/frobt.2024.1489884
+- id: fbg
+  year: 2025
+  type: Journal article
+  title: Fiber Bragg grating-based tactile sensing tool for minimally invasive surgery
+  authors: Zhenyu Zhang, Georgios Violakis, Abu Bakar Dawood, Ahmad Abdalwareth, Kaspar Althoefer, Panagiotis Polygerinos, Martin Angelmahr and
+    Wolfgang Schade
+  url: https://uwe-repository.worktribe.com/output/16805951
