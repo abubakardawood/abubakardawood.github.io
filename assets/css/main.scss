@@ -180,18 +180,54 @@ a:hover {
 
 
 /* ==========================================
-   Profile Photograph
+   Responsive Profile Photograph
    ========================================== */
 
-.author__avatar img {
-    width: 160px;
-    height: 160px;
+/* Photograph container */
+
+.author__avatar {
     max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Desktop photograph */
+
+.author__avatar img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
+    object-position: center;
     border-radius: 50%;
     border: 2px solid $abd-red;
     padding: 3px;
     box-sizing: border-box;
+}
+
+/* Tablets and smaller laptop windows */
+
+@media screen and (max-width: 1024px) {
+    .author__avatar img {
+        width: 130px;
+    }
+}
+
+/* Mobile phones */
+
+@media screen and (max-width: 768px) {
+    .author__avatar img {
+        width: 100px;
+    }
+}
+
+/* Smaller mobile phones */
+
+@media screen and (max-width: 480px) {
+    .author__avatar img {
+        width: 80px;
+    }
 }
 
 
