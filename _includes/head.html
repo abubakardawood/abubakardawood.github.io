@@ -1,3 +1,4 @@
+
 <meta charset="utf-8">
 
 {% include seo.html %}
@@ -11,8 +12,112 @@
     document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
-<!-- Main website stylesheet -->
+<!-- Main website stylesheet with automatic cache refresh -->
 
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+<!-- Responsive circular profile photograph -->
+
+<style>
+
+  /* Square photograph container */
+
+  div.profile_box > div.author__avatar {
+    position: relative !important;
+    display: block !important;
+
+    width: 160px !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    aspect-ratio: 1 / 1 !important;
+
+    flex: 0 0 auto !important;
+
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Remove previous square-container workaround */
+
+  div.profile_box > div.author__avatar::before {
+    content: none !important;
+    display: none !important;
+  }
+
+  /* Circular photograph inside the square container */
+
+  div.profile_box > div.author__avatar > img {
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+
+    border-radius: 50% !important;
+    border: 2px solid #E30613 !important;
+    padding: 3px !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* Tablets and narrow desktop windows */
+
+  @media screen and (max-width: 1024px) {
+
+    div.profile_box > div.author__avatar {
+      width: 130px !important;
+    }
+
+  }
+
+  /* Allow the horizontal profile layout to wrap */
+
+  @media screen and (max-width: 924px) {
+
+    .profile_box {
+      flex-wrap: wrap !important;
+      align-items: center !important;
+    }
+
+  }
+
+  /* Mobile devices */
+
+  @media screen and (max-width: 768px) {
+
+    div.profile_box > div.author__avatar {
+      width: 100px !important;
+    }
+
+  }
+
+  /* Smaller mobile phones */
+
+  @media screen and (max-width: 480px) {
+
+    div.profile_box > div.author__avatar {
+      width: 80px !important;
+    }
+
+  }
+
+</style>
 
 <meta http-equiv="cleartype" content="on">
