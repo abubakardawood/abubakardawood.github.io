@@ -1,0 +1,306 @@
+<style>
+#sceep-explorer {--sc-red:#b80510;--sc-line:#e0e3e7;color:#262626;font:inherit;container-type:inline-size;}
+#sceep-explorer * {box-sizing:border-box;}
+#sceep-explorer .sc-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start;}
+#sceep-explorer .sc-card {border:1px solid var(--sc-line);border-radius:9px;padding:clamp(12px,2vw,20px);min-width:0;background:#fff;}
+#sceep-explorer h3 {margin:0 0 8px;font-size:1.05rem;}
+#sceep-explorer h4 {margin:14px 0 7px;font-size:.85rem;}
+#sceep-explorer p {margin:0 0 10px;}
+#sceep-explorer .sc-kicker {display:block;color:var(--sc-red);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.065em;margin:0 0 6px;}
+#sceep-explorer .sc-note {font-size:.79rem;color:#59606b;line-height:1.5;}
+#sceep-explorer .sc-instruction {font-size:.8rem;line-height:1.5;background:#f9eeee;border-left:3px solid var(--sc-red);padding:9px 10px;margin:10px 0;}
+#sceep-explorer .sc-surface {background:#f5f7f9;border:1px solid var(--sc-line);border-radius:6px;padding:5px;}
+#sceep-explorer svg {display:block;width:100%;height:auto;overflow:visible;user-select:none;-webkit-user-select:none;}
+#sceep-explorer [data-cap-svg], #sceep-explorer [data-skin] {touch-action:none;}
+#sceep-explorer .sc-interact {touch-action:none;cursor:grab;outline:none;}
+#sceep-explorer .sc-interact:active {cursor:grabbing;}
+#sceep-explorer .sc-interact:focus-visible {outline:2px solid #b80510;outline-offset:2px;}
+#sceep-explorer .sc-touch {cursor:crosshair;}
+#sceep-explorer .sc-actions {display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;}
+#sceep-explorer button {color:#262626;background:#fff;border:1px solid #ccd0d5;border-radius:5px;padding:7px 10px;cursor:pointer;font:inherit;font-size:.76rem;}
+#sceep-explorer button[aria-pressed=true] {color:#fff;border-color:var(--sc-red);background:var(--sc-red);}
+#sceep-explorer button:focus-visible {outline:2px solid #e30613;outline-offset:3px;}
+#sceep-explorer .sc-metrics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0;}
+#sceep-explorer .sc-metric {background:#f7f7f8;border-left:3px solid #e30613;padding:9px;min-width:0;}
+#sceep-explorer .sc-metric small {display:block;color:#555;font-size:.73rem;}
+#sceep-explorer .sc-metric strong {display:block;font-size:1rem;color:var(--sc-red);font-variant-numeric:tabular-nums;}
+#sceep-explorer .sc-cap-main {background:#f9eeee;border-left:3px solid #e30613;padding:10px;margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
+#sceep-explorer .sc-cap-main strong {display:block;color:var(--sc-red);font-size:1.55rem;line-height:1.2;font-variant-numeric:tabular-nums;}
+#sceep-explorer .sc-cap-main small {font-size:.75rem;color:#555;}
+#sceep-explorer .sc-legend {display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0;font-size:.73rem;color:#555;}
+#sceep-explorer .sc-legend span::before {content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:var(--swatch);}
+#sceep-explorer .sc-formula {text-align:center;font-family:Georgia,serif;font-size:1.05rem;margin:12px 0;}
+#sceep-explorer .sc-paper {font-size:.86rem;min-width:0;}
+#sceep-explorer .sc-paper a {color:var(--sc-red);overflow-wrap:anywhere;}
+#sceep-explorer .sc-research-papers {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;}
+#sceep-explorer .sc-live-heading {display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap;}
+#sceep-explorer .sc-live-heading h4 {margin:8px 0;}
+#sceep-explorer .sc-live {font-size:.68rem;font-weight:700;color:#a32730;letter-spacing:.06em;}
+#sceep-explorer .sc-live::before {content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#b80510;margin-right:5px;}
+#sceep-explorer .sc-handle {fill:#fff;stroke:#b80510;stroke-width:1.6;}
+#sceep-explorer .sc-handle-arrow {fill:none;stroke:#b80510;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+#sceep-explorer .sc-demo-row {display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;}
+#sceep-explorer .sc-graphic-col,#sceep-explorer .sc-results-col {min-width:0;}
+#sceep-explorer .sc-results-col .sc-live-heading:first-child h4 {margin-top:0;}
+#sceep-explorer .sc-results-col .sc-cap-main {margin-top:0;}
+#sceep-explorer .sc-model-note {margin-top:12px;padding-top:12px;border-top:1px solid var(--sc-line);}
+#sceep-explorer [data-skin-handle],#sceep-explorer [data-cap-handle] {cursor:ew-resize;}
+#sceep-explorer .sc-column-title {font-size:.85rem;margin:0 0 8px;}
+@container (min-width:610px) {
+  #sceep-explorer .sc-demo-row {grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:20px;}
+  #sceep-explorer .sc-results-col {border-left:1px solid var(--sc-line);padding-left:20px;}
+  #sceep-explorer .sc-research-papers {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+#sceep-explorer p.sc-intro {margin:0 0 18px;line-height:1.65;font-size:inherit;}
+</style>
+<div id="sceep-explorer">
+  <p class="sc-intro">SCEEP is a soft and stretchable capacitive electronic skin designed to enable simultaneous sensing of external touch and overall deformation. A key feature of this sensing approach is that local contact and global stretch can be distinguished from one another, allowing the sensor to estimate where touch occurs while also tracking how the skin itself is being deformed. This makes it particularly relevant for soft robotic systems, where both exteroception and proprioception are important.</p>
+  <div class="sc-layout">
+    <section class="sc-card sc-principle" aria-labelledby="sc-cap-title">
+      <span class="sc-kicker">01 · Sensing principle</span>
+      <h3 id="sc-cap-title">Soft parallel-plate capacitor</h3>
+      <p class="sc-note">Deforming two compliant electrodes and their soft dielectric changes the electrical capacitance.</p>
+      <div class="sc-instruction"><strong>Try it:</strong> The left edge is fixed. Hold the double-headed arrow on the right and drag right to stretch or left to relax. Release to retain the selected stretch. Hold the indenter and drag down to press; release to remove indentation while keeping the stretch.</div>
+      <div class="sc-demo-row">
+        <div class="sc-graphic-col">
+          <h4 class="sc-column-title">Interactive capacitor</h4>
+      <div class="sc-surface">
+        <svg data-cap-svg viewBox="0 0 360 235" aria-label="Interactive cross section of a soft capacitor with a fixed left edge, adjustable right edge and draggable indenter">
+          <defs><linearGradient id="sc-plunger" x1="0" x2="1"><stop offset="0" stop-color="#687787"/><stop offset=".5" stop-color="#b3bdc7"/><stop offset="1" stop-color="#687787"/></linearGradient></defs>
+          <text data-cap-indent-instruction x="132" y="13" text-anchor="middle" fill="#465467" font-size="10" font-weight="600">Hold &amp; drag down</text>
+          <path data-cap-reference fill="none" stroke="#aeb5be" stroke-dasharray="3 3" stroke-width="1"/>
+          <g data-cap-body pointer-events="none">
+            <path data-dielectric fill="#f5dce0" stroke="#d09ca4" stroke-width="1"/>
+            <path data-electrode-top fill="none" stroke="#a64650" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path data-electrode-bottom fill="none" stroke="#a64650" stroke-width="5" stroke-linecap="round"/>
+            <path data-cap-footprint fill="#b80510" fill-opacity=".06" stroke="none"/>
+          </g>
+          <g data-indenter class="sc-interact" tabindex="0" role="button" aria-label="Indenter: drag down or hold Down arrow or Space to indent; release to recover">
+            <rect x="-28" y="-66" width="56" height="78" fill="transparent"/>
+            <rect data-indenter-shaft x="-10" y="-58" width="20" height="44" rx="3" fill="url(#sc-plunger)" stroke="#526174"/>
+            <rect data-indenter-tip x="-20" y="-18" width="40" height="18" rx="4" fill="url(#sc-plunger)" stroke="#526174" stroke-width="1.2"/>
+            <path d="M0 -48 V-24 M-4 -29 L0 -24 L4 -29" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g data-cap-fixed pointer-events="none">
+            <rect x="29" y="88" width="9" height="100" rx="2" fill="#79838f"/>
+            <path d="M29 96 l-9 8 M29 115 l-9 8 M29 134 l-9 8 M29 153 l-9 8 M29 172 l-9 8" stroke="#a1aab4" stroke-width="1.5"/>
+            <rect data-cap-clamp-link x="38" y="136" width="22" height="12" rx="2" fill="#79838f"/>
+            <text x="34" y="200" text-anchor="middle" font-size="9" font-weight="600" fill="#56616f">Fixed</text>
+          </g>
+          <g data-cap-handle="1" class="sc-interact" tabindex="0" role="slider" aria-label="Right edge stretch control: drag right to stretch, left to relax. Release to retain stretch. Keyboard Left and Right adjust strain." aria-valuemin="0" aria-valuemax="50" aria-valuenow="0">
+            <rect x="-23" y="-24" width="46" height="48" fill="transparent"/><circle class="sc-handle" r="15"/><path class="sc-handle-arrow" d="M-10 0 H10 M-10 0 L-5 -5 M-10 0 L-5 5 M10 0 L5 -5 M10 0 L5 5"/>
+          </g>
+          <g data-cap-dim stroke="#647182" stroke-width="1" fill="none" pointer-events="none"><line data-cap-dim-line/><path data-cap-dim-ticks/></g>
+          <text data-cap-dim-label fill="#526174" font-size="10" text-anchor="middle">d</text>
+          <text x="180" y="209" text-anchor="middle" fill="#a32730" font-size="10" font-weight="600">Drag right edge · release to hold stretch</text>
+          <text x="180" y="224" text-anchor="middle" fill="#65707e" font-size="9">Cross-section · thickness exaggerated</text>
+        </svg>
+      </div>
+      <div class="sc-legend"><span style="--swatch:#a64650">Soft electrodes</span><span style="--swatch:#f5dce0">Dielectric</span><span style="--swatch:#82909d">Indenter</span></div>
+      <div class="sc-metrics">
+        <div class="sc-metric"><small>In-plane strain (held)</small><strong data-cap-strain>0.0%</strong></div>
+        <div class="sc-metric"><small>Indentation depth</small><strong data-cap-indent>0.000 mm</strong></div>
+        <div class="sc-metric"><small>Electrode overlap area</small><strong data-cap-area>400.0 mm²</strong></div>
+        <div class="sc-metric"><small>Gap under indenter</small><strong data-cap-gap>1.000 mm</strong></div>
+      </div>
+      <div class="sc-actions"><button type="button" data-cap-reset>Reset / clear plot</button></div>
+      <div class="sc-formula">C = ε₀εᵣ A / d</div>
+        </div>
+        <div class="sc-results-col">
+          <h4 class="sc-column-title">Live capacitive response</h4>
+      <div class="sc-cap-main"><div><small>Calculated capacitance</small><strong data-cap-value>10.63 pF</strong></div><small data-cap-change>ΔC/C₀ = 0.0%</small></div>
+      <div class="sc-live-heading"><h4>Capacitance versus time</h4><span class="sc-live">LIVE</span></div>
+      <div class="sc-surface"><svg data-cap-plot viewBox="0 0 360 174" role="img" aria-label="Live capacitance time series in picofarads, showing the last twelve seconds"></svg></div>
+      <div class="sc-legend"><span style="--swatch:#b80510">Calculated C</span><span style="--swatch:#a6adb5">Undeformed C₀</span></div>
+        </div>
+      </div>
+      <p class="sc-note sc-model-note"><strong>Illustrative model:</strong> initial area 400 mm², thickness 1 mm, εᵣ = 3. The idealised incompressible uniaxial stretch (with free transverse contraction) increases overlap area and reduces thickness. The selected strain is held by the stretching rig. The flat indenter reduces the gap over a nominal 25% of the electrode area; the two regions are approximated as parallel capacitors. Local lateral deformation, transition regions, fringing and material time dependence are neglected. Indentation recovery animation is for interaction only; not a measured material response.</p>
+    </section>
+    <section class="sc-card sc-device" aria-labelledby="sc-device-title">
+      <span class="sc-kicker">02 · Research application</span>
+      <h3 id="sc-device-title">SCEEP electronic skin</h3>
+      <p class="sc-note">Twenty orthogonal soft terminals overlap to create 100 taxels for contact localisation and global deformation sensing.</p>
+      <div class="sc-instruction"><strong>Try it:</strong> The left edge is fixed. Hold the double-headed arrow on the right and drag right to stretch or left to relax. Release to keep the selected stretch. Press and hold any taxel to apply touch; drag across the skin to move the contact. Release to remove touch only.</div>
+      <div class="sc-demo-row">
+        <div class="sc-graphic-col">
+          <h4 class="sc-column-title">Interactive sensing skin</h4>
+      <div class="sc-surface">
+        <svg data-skin viewBox="0 0 360 310" aria-label="Interactive ten by ten electronic skin with fixed left edge, extended terminals and adjustable right edge">
+          <rect data-skin-substrate fill="#fff" stroke="#d6dbe0" rx="5"/>
+          <g data-vertical-terminals pointer-events="none"></g><g data-horizontal-terminals pointer-events="none"></g><g data-grid pointer-events="none"></g>
+          <g data-labels fill="#56616f" font-size="8" pointer-events="none"></g>
+          <circle data-contact r="8" fill="none" stroke="#323b48" stroke-width="1.8" stroke-dasharray="3 2" pointer-events="none"/>
+          <rect data-touch-surface class="sc-interact sc-touch" fill="transparent" tabindex="0" role="button" aria-label="Touch surface: hold or drag to touch. Keyboard: arrows select taxel, Space applies touch until released."/>
+          <g data-fixed-edge pointer-events="none">
+            <rect x="12" y="34" width="8" height="222" rx="2" fill="#79838f"/>
+            <path d="M12 44 l-8 8 M12 66 l-8 8 M12 88 l-8 8 M12 110 l-8 8 M12 132 l-8 8 M12 154 l-8 8 M12 176 l-8 8 M12 198 l-8 8 M12 220 l-8 8 M12 242 l-8 8" stroke="#a1aab4" stroke-width="1.4"/>
+            <rect x="20" y="139" width="23" height="12" rx="2" fill="#79838f"/>
+            <text x="17" y="270" text-anchor="middle" font-size="9" font-weight="600" fill="#56616f">Fixed</text>
+          </g>
+          <g data-skin-handle="1" class="sc-interact" tabindex="0" role="slider" aria-label="Right edge stretch control: drag right to stretch, left to relax. Release to retain stretch. Keyboard Left and Right adjust strain." aria-valuemin="0" aria-valuemax="25" aria-valuenow="0"><rect x="-23" y="-24" width="46" height="48" fill="transparent"/><circle class="sc-handle" r="15"/><path class="sc-handle-arrow" d="M-10 0 H10 M-10 0 L-5 -5 M-10 0 L-5 5 M10 0 L5 -5 M10 0 L5 5"/></g>
+          <text x="180" y="13" font-size="10" text-anchor="middle" fill="#56616f">X terminals · vertical</text>
+          <text x="180" y="281" font-size="10" text-anchor="middle" fill="#56616f">Y terminals · horizontal</text>
+          <text x="180" y="297" font-size="10" text-anchor="middle" fill="#a32730" font-weight="600">Drag right edge · release to hold stretch</text>
+        </svg>
+      </div>
+      <div class="sc-legend"><span style="--swatch:#edc8cc">Terminal strip</span><span style="--swatch:#dba0a7">Overlapping taxel</span><span style="--swatch:#b80510">Stronger model response</span></div>
+      <div class="sc-metrics"><div class="sc-metric"><small>Estimated global strain (held)</small><strong data-estimate>0.0%</strong></div><div class="sc-metric"><small>Estimated contact location</small><strong data-position>No touch</strong></div></div>
+      <div class="sc-actions" aria-label="Signal view"><button type="button" data-mode="raw" aria-pressed="true">Combined response</button><button type="button" data-mode="local" aria-pressed="false">Remove stretch</button><button type="button" data-skin-reset>Reset / clear plot</button></div>
+        </div>
+        <div class="sc-results-col">
+      <h4>20 terminal signals</h4>
+      <div class="sc-surface"><svg data-channels viewBox="0 0 360 196" role="img" aria-label="Responses of ten X and ten Y sensing terminals"></svg></div>
+      <div class="sc-legend"><span style="--swatch:#aeb6c0">Estimated stretch</span><span style="--swatch:#b80510">Local contribution</span></div>
+      <div class="sc-live-heading"><h4>Peak terminal response versus time</h4><span class="sc-live">LIVE</span></div>
+      <div class="sc-surface"><svg data-skin-plot viewBox="0 0 360 174" role="img" aria-label="Live peak terminal response and stretch baseline over the last twelve seconds"></svg></div>
+      <div class="sc-legend"><span style="--swatch:#b80510">Peak displayed signal</span><span style="--swatch:#89939f">Estimated stretch baseline</span></div>
+        </div>
+      </div>
+      <p class="sc-note sc-model-note"><strong>Illustrative model:</strong> additive synthetic terminal responses with unit strain-to-capacitance gain and a Gaussian local signal. The selected global strain is held after dragging, as if the skin were clamped in a test rig. Touch intensity is fixed at 60% of the model input while held. Median subtraction and peak localisation demonstrate decoupling, not the published algorithm. Taxel colours are inferred from terminal signals; the 100 intersections are not independent measurement channels. No force calibration or experimental data are used.</p>
+    </section>
+    <aside class="sc-card sc-associated">
+      <h3>Associated research</h3>
+      <div class="sc-research-papers">
+        <div class="sc-paper"><p><strong>Silicone-based Capacitive E-skin for Exteroception and Proprioception</strong></p><p class="sc-note">Abu Bakar Dawood, Hareesh Godaba, Ahmad Ataka and Kaspar Althoefer<br>IEEE/RSJ IROS, 2020</p><p><a href="https://doi.org/10.1109/IROS45743.2020.9340945">DOI / paper</a> · <a href="https://uwe-repository.worktribe.com/output/16805881">University repository</a></p></div>
+        <div class="sc-paper"><p><strong>Learning decoupled multi-touch force estimation, localization and stretch for soft capacitive e-skin</strong></p><p class="sc-note">Abu Bakar Dawood, Claudio Coppola and Kaspar Althoefer</p><p><a href="https://uwe-repository.worktribe.com/output/16805918">University repository</a></p></div>
+      </div>
+      <h4>Why decouple?</h4><p class="sc-note">Separating global deformation from local touch helps a soft robot sense contact with its surroundings while estimating its own deformation.</p>
+      <noscript><p>Enable JavaScript to interact with these models.</p></noscript>
+    </aside>
+  </div>
+</div>
+<script>
+(function(){
+  'use strict';
+  const root=document.getElementById('sceep-explorer');if(!root||root.dataset.ready)return;root.dataset.ready='true';
+  const q=s=>root.querySelector(s),qa=s=>Array.from(root.querySelectorAll(s));
+  const ns='http://www.w3.org/2000/svg';
+  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+  const attrs=(node,values)=>{Object.entries(values).forEach(([k,v])=>node.setAttribute(k,v));return node;};
+  const el=(tag,values,parent)=>{const node=attrs(document.createElementNS(ns,tag),values);parent.appendChild(node);return node;};
+  const txt=(node,content)=>{if(node.textContent!==content)node.textContent=content;};
+  const label=(svg,x,y,content,extra={})=>{const n=el('text',{x,y,fill:'#5a6471','font-size':10,...extra},svg);n.textContent=content;return n;};
+  function point(svg,e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse());}
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const recover=(current,target,dt)=>{if(target!==0||reduced)return target;const next=current*Math.exp(-dt/0.085);return next<0.001?0:next;};
+  const releases=[];
+  // Direct pointer manipulation, including touch, pointer capture and keyboard holds.
+  function drag(node,svg,handlers,keyNames){
+    let pid=null,heldKey=null,start=null;
+    const end=()=>{const was=pid!==null||heldKey!==null;const p=pid;pid=null;heldKey=null;start=null;if(p!==null&&node.hasPointerCapture(p))node.releasePointerCapture(p);if(was)handlers.end();};
+    node.addEventListener('pointerdown',e=>{if(pid!==null||heldKey!==null||(e.pointerType==='mouse'&&e.button!==0))return;e.preventDefault();pid=e.pointerId;start=point(svg,e);node.setPointerCapture(pid);handlers.start(start);});
+    node.addEventListener('pointermove',e=>{if(e.pointerId!==pid)return;e.preventDefault();handlers.move(point(svg,e),start);});
+    ['pointerup','pointercancel','lostpointercapture'].forEach(type=>node.addEventListener(type,e=>{if(e.pointerId===pid)end();}));
+    node.addEventListener('keydown',e=>{if(!keyNames.includes(e.key)||pid!==null)return;e.preventDefault();if(!heldKey){heldKey=e.key;handlers.key();}});
+    node.addEventListener('keyup',e=>{if(e.key===heldKey){e.preventDefault();end();}});
+    node.addEventListener('blur',()=>{if(heldKey!==null)end();});
+    releases.push(end);
+    return end;
+  }
+  // Fixed, labelled rolling time window. Samples use actual monotonic elapsed time.
+  function makePlot(svg,min,max,ticks,baseline,series,unit){
+    const L=40,R=350,T=22,B=137,W=R-L,H=B-T,seconds=12;
+    const py=v=>B-(v-min)/(max-min)*H;
+    ticks.forEach(v=>{const y=py(v);el('line',{x1:L,y1:y,x2:R,y2:y,stroke:'#dde1e6','stroke-width':1},svg);label(svg,L-7,y+3,String(v),{'text-anchor':'end','font-size':9});});
+    for(let s=-12;s<=0;s+=3){const x=R+s/seconds*W;el('line',{x1:x,y1:T,x2:x,y2:B,stroke:'#e4e7eb','stroke-width':.8},svg);label(svg,x,B+14,s===0?'0':String(s),{'text-anchor':'middle','font-size':9});}
+    el('path',{d:`M${L} ${T} V${B} H${R}`,fill:'none',stroke:'#87919d','stroke-width':1},svg);
+    label(svg,8,10,unit,{'font-size':9,'font-weight':600});label(svg,(L+R)/2,168,'Time relative to now (s)',{'text-anchor':'middle','font-size':9});
+    if(baseline!==null)el('line',{x1:L,y1:py(baseline),x2:R,y2:py(baseline),stroke:'#a6adb5','stroke-width':1.4,'stroke-dasharray':'4 3'},svg);
+    const paths=series.map(s=>el('path',{fill:'none',stroke:s.color,'stroke-width':s.width||2,'stroke-linejoin':'round','stroke-linecap':'round',...s.dash&&{'stroke-dasharray':s.dash}},svg));
+    const dots=series.map(s=>el('circle',{r:2.7,fill:s.color},svg));
+    let samples=[];
+    function add(t,values){
+      samples.push({t,values});const cut=t-seconds;while(samples.length>1&&samples[1].t<cut)samples.shift();
+      const visible=samples.filter(s=>s.t>=cut);
+      if(samples[0].t<cut&&visible.length){const a=samples[0],b=visible[0],f=clamp((cut-a.t)/(b.t-a.t),0,1);visible.unshift({t:cut,values:a.values.map((v,i)=>v+(b.values[i]-v)*f)});}
+      paths.forEach((p,i)=>{const d=visible.map((s,j)=>(j?'L':'M')+(R+(s.t-t)/seconds*W).toFixed(2)+' '+py(s.values[i]).toFixed(2)).join(' ');p.setAttribute('d',d);attrs(dots[i],{cx:R,cy:py(values[i])});});
+    }
+    return {add,clear(){samples=[];paths.forEach(p=>p.setAttribute('d',''));}};
+  }
+  const capSvg=q('[data-cap-svg]'),skinSvg=q('[data-skin]');
+  const cap={s:0,c:0,ts:0,tc:0};
+  const device={s:0,ts:0,touch:0,tt:0,x:5,y:3,mode:'raw'};
+  const eps0=8.8541878128e-12,epsR=3,A0=400,d0=1,f=.25,C0=eps0*epsR*(A0*1e-6)/(d0*1e-3)*1e12;
+  const capPlot=makePlot(q('[data-cap-plot]'),8,24,[8,12,16,20,24],C0,[{color:'#b80510'}],'C (pF)');
+  const skinPlot=makePlot(q('[data-skin-plot]'),0,75,[0,25,50,75],null,[{color:'#89939f',dash:'4 3',width:1.5},{color:'#b80510'}],'ΔC/C₀ (%)');
+  function renderCap(){
+    const stretch=1+cap.s,transverse=1/Math.sqrt(stretch),area=A0*stretch*transverse,gap=d0*transverse,localGap=gap*(1-cap.c);
+    const C=eps0*epsR*(area*1e-6)*((1-f)/(gap*1e-3)+f/(localGap*1e-3))*1e12;
+    const w=144*stretch,h=66*transverse,L=60,R=L+w,M=L+w/2,B=175,T=B-h,depth=h*cap.c,half=w*f/2,shoulder=Math.min(12,w*.075),P=T+depth;
+    const top=`M${L} ${T} H${M-half-shoulder} Q${M-half-4} ${T} ${M-half} ${P} H${M+half} Q${M+half+4} ${T} ${M+half+shoulder} ${T} H${R}`;
+    q('[data-electrode-top]').setAttribute('d',top);q('[data-dielectric]').setAttribute('d',top+` V${B} H${L} Z`);q('[data-electrode-bottom]').setAttribute('d',`M${L} ${B} H${R}`);
+    q('[data-cap-reference]').setAttribute('d',`M60 109 H204 V175 H60 Z`);
+    q('[data-cap-footprint]').setAttribute('d',`M${M-half} ${P} H${M+half} V${B} H${M-half} Z`);
+    const tipWidth=2*half;attrs(q('[data-indenter-tip]'),{x:-half,width:tipWidth});attrs(q('[data-indenter]'),{transform:`translate(${M} ${P-3})`});
+    attrs(q('[data-cap-handle]'),{transform:`translate(${R+25} ${(T+B)/2})`,'aria-valuenow':(cap.s*100).toFixed(1),'aria-valuetext':(cap.s*100).toFixed(1)+'% stretch'});
+    attrs(q('[data-cap-clamp-link]'),{y:(T+B)/2-6});attrs(q('[data-cap-indent-instruction]'),{x:M});
+    const dimX=M+half-5;attrs(q('[data-cap-dim-line]'),{x1:dimX,y1:P+5,x2:dimX,y2:B-5});q('[data-cap-dim-ticks]').setAttribute('d',`M${dimX-3} ${P+5} h6 M${dimX-3} ${B-5} h6`);attrs(q('[data-cap-dim-label]'),{x:dimX-9,y:(P+B)/2+3});
+    txt(q('[data-cap-value]'),C.toFixed(2)+' pF');txt(q('[data-cap-change]'),'ΔC/C₀ = '+((C/C0-1)*100).toFixed(1)+'%');txt(q('[data-cap-strain]'),(cap.s*100).toFixed(1)+'%');txt(q('[data-cap-indent]'),(gap*cap.c).toFixed(3)+' mm');txt(q('[data-cap-area]'),area.toFixed(1)+' mm²');txt(q('[data-cap-gap]'),localGap.toFixed(3)+' mm');
+    return C;
+  }
+  const capHandle=q('[data-cap-handle]');
+  let initialCapStrain=0;
+  drag(capHandle,capSvg,{start(){initialCapStrain=cap.s;},move(p,a){cap.s=cap.ts=clamp(initialCapStrain+(p.x-a.x)/144,0,.5);},key(){},end(){cap.ts=cap.s;}},[]);
+  capHandle.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?.5:cap.s+(e.key==='ArrowRight'?.01:-.01);cap.s=cap.ts=clamp(next,0,.5);});
+  let indentStart=0;
+  drag(q('[data-indenter]'),capSvg,{start(){indentStart=cap.c;cap.tc=cap.c;},move(p,a){cap.c=cap.tc=clamp(indentStart+(p.y-a.y)/(66/Math.sqrt(1+cap.s)),0,.6);},key(){cap.c=cap.tc=.45;},end(){cap.tc=0;}},['ArrowDown',' ','Enter']);
+  // Ten continuous strips on each axis, extending outside all 100 intersections.
+  const vGroup=q('[data-vertical-terminals]'),hGroup=q('[data-horizontal-terminals]'),grid=q('[data-grid]'),labels=q('[data-labels]');
+  const vs=[],hs=[],cells=[],xl=[],yl=[];
+  for(let i=0;i<10;i++){
+    vs.push(el('rect',{fill:'#d98b95',opacity:.50,rx:1.5},vGroup));hs.push(el('rect',{fill:'#d98b95',opacity:.50,rx:1.5},hGroup));
+    xl.push(label(labels,0,0,'X'+(i+1),{'font-size':8,'text-anchor':'middle'}));yl.push(label(labels,0,0,'Y'+(i+1),{'font-size':8,'text-anchor':'end'}));
+    for(let j=0;j<10;j++)cells.push({i,j,node:el('rect',{fill:'#b80510','fill-opacity':0},grid)});
+  }
+  const channelSvg=q('[data-channels]'),channelBars=[];
+  for(let axis=0;axis<2;axis++){
+    const B=axis?181:83;label(channelSvg,7,B-70,axis?'Y terminals':'X terminals',{'font-size':10,'font-weight':600});
+    [0,25,50,75].forEach(v=>{const y=B-v*.72;el('line',{x1:28,y1:y,x2:352,y2:y,stroke:'#dfe3e7','stroke-width':.7},channelSvg);label(channelSvg,24,y+3,String(v),{'font-size':8,'text-anchor':'end'});});
+    for(let i=0;i<10;i++){const x=35+i*31.5,b=el('rect',{x,width:19,y:B,height:0,fill:'#aeb6c0'},channelSvg),r=el('rect',{x,width:19,y:B,height:0,fill:'#b80510'},channelSvg);label(channelSvg,x+9.5,B+10,(axis?'Y':'X')+(i+1),{'font-size':8,'text-anchor':'middle'});channelBars.push({axis,i,B,b,r});}
+  }
+  const median=a=>{const b=[...a].sort((x,y)=>x-y);return (b[4]+b[5])/2;};
+  const peak=a=>a.reduce((best,v,i)=>v>a[best]?i:best,0);
+  const geometry=()=>{const w=176*(1+device.s),h=176;return {w,h,L:66,T:57,cw:w/10,ch:h/10,ext:22};};
+  function renderSkin(){
+    const {w,h,L,T,cw,ch,ext}=geometry();
+    attrs(q('[data-skin-substrate]'),{x:L-ext-3,y:T-ext-3,width:w+2*ext+6,height:h+2*ext+6});
+    attrs(q('[data-touch-surface]'),{x:L,y:T,width:w,height:h});
+    const s=device.s*100;
+    const response=p=>Array.from({length:10},(_,i)=>s+.5*device.touch*Math.exp(-.5*Math.pow((i-p)/.85,2)));
+    const X=response(device.x),Y=response(device.y),baseline=(median(X)+median(Y))/2;
+    const xr=X.map(v=>Math.max(0,v-baseline)),yr=Y.map(v=>Math.max(0,v-baseline));
+    for(let i=0;i<10;i++){
+      attrs(vs[i],{x:L+i*cw+.15*cw,y:T-ext,width:.7*cw,height:h+2*ext});attrs(hs[i],{x:L-ext,y:T+i*ch+.15*ch,width:w+2*ext,height:.7*ch});
+      attrs(xl[i],{x:L+(i+.5)*cw,y:T-ext-6});attrs(yl[i],{x:L-ext-2,y:T+(i+.5)*ch+3});
+    }
+    cells.forEach(({i,j,node})=>attrs(node,{x:L+j*cw+.15*cw,y:T+i*ch+.15*ch,width:.7*cw,height:.7*ch,'fill-opacity':clamp(((device.mode==='raw'?baseline:0)+Math.min(xr[j],yr[i]))/75,0,.86)}));
+    attrs(q('[data-contact]'),{cx:L+(device.x+.5)*cw,cy:T+(device.y+.5)*ch,opacity:device.touch>.5?1:0});
+    attrs(q('[data-skin-handle]'),{transform:`translate(${L+w+ext+24} ${T+h/2})`,'aria-valuenow':(device.s*100).toFixed(1),'aria-valuetext':(device.s*100).toFixed(1)+'% stretch'});
+    channelBars.forEach(({axis,i,B,b,r})=>{const local=(axis?yr:xr)[i],global=device.mode==='raw'?Math.min((axis?Y:X)[i],baseline):0;attrs(b,{height:global*.72,y:B-global*.72});attrs(r,{height:local*.72,y:B-(global+local)*.72});});
+    txt(q('[data-estimate]'),baseline.toFixed(1)+'%');const detected=Math.max(...xr,...yr)>.5;txt(q('[data-position]'),detected?'X'+(peak(xr)+1)+' · Y'+(peak(yr)+1):'No touch');
+    return [baseline,device.mode==='raw'?Math.max(...X,...Y):Math.max(...xr,...yr)];
+  }
+  const skinHandle=q('[data-skin-handle]');
+  let initialSkinStrain=0;
+  drag(skinHandle,skinSvg,{start(){initialSkinStrain=device.s;},move(p,a){device.s=device.ts=clamp(initialSkinStrain+(p.x-a.x)/176,0,.25);},key(){},end(){device.ts=device.s;}},[]);
+  skinHandle.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?.25:device.s+(e.key==='ArrowRight'?.01:-.01);device.s=device.ts=clamp(next,0,.25);});
+  const touchSurface=q('[data-touch-surface]');
+  function select(p){const g=geometry();device.x=clamp(Math.floor((p.x-g.L)/g.cw),0,9);device.y=clamp(Math.floor((p.y-g.T)/g.ch),0,9);}
+  drag(touchSurface,skinSvg,{start(p){select(p);device.touch=device.tt=60;},move(p){select(p);},key(){device.touch=device.tt=60;},end(){device.tt=0;}},[' ','Enter']);
+  touchSurface.addEventListener('keydown',e=>{const dirs={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(!dirs[e.key])return;e.preventDefault();const [dx,dy]=dirs[e.key];device.x=clamp(device.x+dx,0,9);device.y=clamp(device.y+dy,0,9);});
+  qa('[data-mode]').forEach(b=>b.addEventListener('click',()=>{device.mode=b.dataset.mode;qa('[data-mode]').forEach(n=>n.setAttribute('aria-pressed',String(n===b)));}));
+  function releaseAll(){releases.forEach(fn=>fn());cap.tc=device.tt=0;cap.ts=cap.s;device.ts=device.s;}
+  window.addEventListener('blur',releaseAll);document.addEventListener('visibilitychange',()=>{if(document.hidden)releaseAll();});
+  q('[data-cap-reset]').addEventListener('click',()=>{releaseAll();cap.s=cap.ts=cap.c=cap.tc=0;capPlot.clear();});
+  q('[data-skin-reset]').addEventListener('click',()=>{releaseAll();device.s=device.ts=device.touch=0;device.x=5;device.y=3;device.mode='raw';qa('[data-mode]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.mode==='raw')));skinPlot.clear();});
+  let prev=performance.now(),lastSample=-Infinity,lastRender=-Infinity;
+  function frame(now){
+    if(!root.isConnected)return;
+    const dt=Math.min(.2,(now-prev)/1000);prev=now;
+    cap.s=recover(cap.s,cap.ts,dt);cap.c=recover(cap.c,cap.tc,dt);device.s=recover(device.s,device.ts,dt);device.touch=recover(device.touch,device.tt,dt);
+    if(now-lastRender>=24){const C=renderCap(),signals=renderSkin();lastRender=now;if(now-lastSample>=48){capPlot.add(now/1000,[C]);skinPlot.add(now/1000,signals);lastSample=now;}}
+    requestAnimationFrame(frame);
+  }
+  renderCap();renderSkin();requestAnimationFrame(frame);
+})();
+</script>

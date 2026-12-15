@@ -3,7 +3,7 @@
     <button type="button" class="abd-top-toggle" aria-controls="abd-main-links" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
     <ul id="abd-main-links" class="abd-main-links">
       {% for link in site.data.academic_navigation.main %}
-        <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+        <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.context_navigation == 'research' and link.url == '/research/' %} aria-current="location"{% endif %}>{{ link.title | escape }}</a></li>
       {% endfor %}
     </ul>
   </nav>
