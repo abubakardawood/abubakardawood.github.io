@@ -47,16 +47,17 @@
   {
     "id": "fbg",
     "year": 2025,
-    "type": "Journal article",
+    "type": "Conference paper",
     "title": "Fiber Bragg grating-based tactile sensing tool for minimally invasive surgery",
     "authors": "Zhenyu Zhang, Georgios Violakis, Abu Bakar Dawood, Ahmad Abdalwareth, Kaspar Althoefer, Panagiotis Polygerinos, Martin Angelmahr and Wolfgang Schade",
     "url": "https://uwe-repository.worktribe.com/output/16805951",
-    "doi": "",
+    "doi": "10.1117/12.3039246",
     "citations": null,
     "pdf": "",
     "sources": [
       "Institutional / publisher record"
-    ]
+    ],
+    "venue": "Optical Fibers and Sensors for Medical Diagnostics, Treatment, and Environmental Applications XXV"
   },
   {
     "id": "abraded-fibre",
@@ -119,13 +120,13 @@
   },
   {
     "id": "sceep",
-    "year": 2021,
-    "type": "Journal article",
+    "year": 2020,
+    "type": "Conference paper",
     "title": "Silicone-based capacitive e-skin for exteroception and proprioception",
     "authors": "Abu Bakar Dawood, Hareesh Godaba, Ahmad Ataka and Kaspar Althoefer",
-    "venue": "IEEE Sensors Journal",
+    "venue": "2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
     "url": "https://uwe-repository.worktribe.com/output/16805881",
-    "doi": "",
+    "doi": "10.1109/iros45743.2020.9340945",
     "citations": null,
     "pdf": "",
     "sources": [
@@ -141,6 +142,66 @@
     "venue": "TAROS",
     "url": "https://uwe-repository.worktribe.com/output/16805852",
     "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "rotary-friction-welding",
+    "year": 2017,
+    "type": "Journal article",
+    "title": "Thermal Model of Rotary Friction Welding for Similar and Dissimilar Metals",
+    "authors": "Abu Bakar Dawood, Shahid Ikramullah Butt, Ghulam Hussain, Mansoor Ahmed Siddiqui, Adnan Maqsood, Faping Zhang",
+    "venue": "Metals",
+    "url": "https://doi.org/10.3390/met7060224",
+    "doi": "10.3390/met7060224",
+    "citations": null,
+    "pdf": "https://uwe-repository.worktribe.com/OutputFile/16803757",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "taros-capacitive",
+    "year": 2020,
+    "type": "Conference paper",
+    "title": "Silicone based capacitive e-skin sensor for soft surgical robots",
+    "authors": "Abu Bakar Dawood, Hareesh Godaba, Kaspar Althoefer",
+    "venue": "TAROS 2020",
+    "url": "https://doi.org/10.1007/978-3-030-63486-5_8",
+    "doi": "10.1007/978-3-030-63486-5_8",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "phd-thesis",
+    "year": 2023,
+    "type": "Thesis",
+    "title": "Soft Capacitive and Optical Tomography-based Sensor Skins",
+    "authors": "Abu Bakar Dawood",
+    "venue": "Queen Mary University of London",
+    "url": "",
+    "doi": "",
+    "citations": null,
+    "pdf": "",
+    "sources": [
+      "Institutional / publisher record"
+    ]
+  },
+  {
+    "id": "taros-variable-stiffness",
+    "year": 2024,
+    "type": "Conference paper",
+    "title": "Variable Stiffness & Dynamic Force Sensor for Tissue Palpation",
+    "authors": "Abu Bakar Dawood, Zhenyu Zhang, Martin Angelmahr, Alberto Arezzo, Kaspar Althoefer",
+    "venue": "TAROS 2024",
+    "url": "https://doi.org/10.1007/978-3-031-72059-8_25",
+    "doi": "10.1007/978-3-031-72059-8_25",
     "citations": null,
     "pdf": "",
     "sources": [
