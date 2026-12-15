@@ -1,0 +1,58 @@
+- title: Research
+  links:
+  - title: Research overview
+    url: /research/
+- title: Electronic skins
+  links:
+  - title: Capacitive sensing
+    url: /research/capacitive-sensing/
+    anchor: capacitive-sensing
+    summary: Explore a soft parallel-plate capacitor and the decoupling of touch and
+      stretch in SCEEP.
+    interactive: true
+  - title: Optical tomography
+    url: /research/optical-tomography/
+    anchor: optical-tomography
+    summary: Infer contact and deformation from changes in transmitted light across
+      a soft sensor.
+  - title: Multimodal sensing
+    url: /research/multimodal-sensing/
+    anchor: multimodal-sensing
+    summary: Distinguish multiple physical stimuli through complementary sensing and
+      learning.
+- title: Medical robotics
+  links:
+  - title: Robotic palpation
+    url: /research/robotic-palpation/
+    anchor: robotic-palpation
+    summary: Estimate tissue mechanical properties from probe–tissue interaction.
+  - title: Optical fibre sensing
+    url: /research/optical-fibre-sensing/
+    anchor: optical-fibre-sensing
+    summary: Explore optical fibre deformation and optical signals for compact force
+      and stiffness sensing.
+  - title: Non-contact palpation
+    url: /research/non-contact-palpation/
+    anchor: non-contact-palpation
+    summary: Investigate tissue deformation under air-jet loading without direct mechanical
+      contact.
+  - title: Tissue phantoms
+    url: /research/tissue-phantoms/
+    anchor: tissue-phantoms
+    summary: Characterise and design soft materials with controlled mechanical properties.
+- title: Other research directions
+  links:
+  - title: Soft robotics
+    url: /research/soft-robotics/
+    anchor: soft-robotics
+    summary: Develop compliant structures, actuation and adaptable mechanical behaviour.
+  - title: Robot learning
+    url: /research/robot-learning/
+    anchor: robot-learning
+    summary: Combine sensing with data-driven interpretation and adaptive physical
+      interaction.
+  - title: Biohybrid systems
+    url: /research/biohybrid-systems/
+    anchor: biohybrid-systems
+    summary: Explore an emerging direction connecting sensing, learning and closed-loop
+      biological control.
