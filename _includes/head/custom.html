@@ -1,6 +1,4 @@
-
 <!-- Personal ABD favicon -->
-
 <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -10,99 +8,128 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 
 <!-- Personal website colour scheme -->
-
 <meta name="msapplication-TileColor" content="#E30613">
 <meta name="msapplication-TileImage" content="/images/mstile-144x144.png">
 <meta name="theme-color" content="#E30613">
 
 <!-- Academic profile icons -->
-
 <link rel="stylesheet" href="/assets/css/academicons.css"/>
 
-<!-- Academic identity structured data -->
-
-{% if page.url == "/" %}
+<!-- Academic identity and website structured data -->
+{% if page.url == '/' or page.url == '/index.html' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "@id": "https://abubakardawood.github.io/#profile",
-  "url": "https://abubakardawood.github.io/",
-  "name": "Dr Abu Bakar Dawood - Academic Website",
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "https://abubakardawood.github.io/#person",
-    "name": "Abu Bakar Dawood",
-    "givenName": "Abu Bakar",
-    "familyName": "Dawood",
-    "honorificPrefix": "Dr",
-    "honorificSuffix": "PhD, FHEA",
-    "alternateName": [
-      "Dr Abu Bakar Dawood",
-      "Abu-Bakar Dawood"
-    ],
-    "url": "https://abubakardawood.github.io/",
-    "image": "https://abubakardawood.github.io/images/profile.jpg",
-    "email": "mailto:a.dawood@uwe.ac.uk",
-    "jobTitle": "Lecturer in Robotics (Robot Learning)",
-    "description": "Lecturer and researcher in robotics, specialising in soft robotics, tactile sensing, electronic skins, biomedical robotics, robot learning and intelligent robotic systems.",
-    "worksFor": {
-      "@type": "CollegeOrUniversity",
-      "name": "University of the West of England",
-      "alternateName": "UWE Bristol",
-      "url": "https://www.uwe.ac.uk/"
-    },
-    "affiliation": {
-      "@type": "Organization",
-      "name": "Bristol Robotics Laboratory",
-      "alternateName": "BRL",
-      "url": "https://www.bristolroboticslab.com/"
-    },
-    "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "Queen Mary University of London",
-        "alternateName": "QMUL",
-        "url": "https://www.qmul.ac.uk/"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "National University of Sciences and Technology",
-        "alternateName": "NUST",
-        "url": "https://nust.edu.pk/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://abubakardawood.github.io/#website",
+      "url": "https://abubakardawood.github.io/",
+      "name": "Dr Abu Bakar Dawood",
+      "alternateName": "Abu Bakar Dawood",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://abubakardawood.github.io/#person"
       }
-    ],
-    "knowsAbout": [
-      "Robotics",
-      "Robot Learning",
-      "Soft Robotics",
-      "Tactile Sensing",
-      "Force Sensing",
-      "Electronic Skins",
-      "Biomedical Robotics",
-      "Surgical Robotics",
-      "Machine Learning",
-      "Adaptive Control",
-      "Physical Human-Robot Interaction",
-      "Biohybrid Robotics"
-    ],
-    "sameAs": [
-      "https://people.uwe.ac.uk/Person/AbuDawood",
-      "https://www.sems.qmul.ac.uk/staff/a.dawood/",
-      "https://scholar.google.com/citations?user=AzD55VcAAAAJ",
-      "https://orcid.org/0000-0002-1800-7919",
-      "https://www.researchgate.net/profile/Abu-Bakar-Dawood",
-      "https://www.linkedin.com/in/abubakardawood/",
-      "https://github.com/abubakardawood",
-      "https://x.com/DawoodAbubakar"
-    ]
-  }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://abubakardawood.github.io/#profile",
+      "url": "https://abubakardawood.github.io/",
+      "name": "Dr Abu Bakar Dawood - Academic Website",
+      "isPartOf": {
+        "@id": "https://abubakardawood.github.io/#website"
+      },
+      "inLanguage": "en-GB",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://abubakardawood.github.io/#person",
+        "name": "Abu Bakar Dawood",
+        "givenName": "Abu Bakar",
+        "familyName": "Dawood",
+        "honorificPrefix": "Dr",
+        "honorificSuffix": "PhD, FHEA",
+        "alternateName": [
+          "Dr Abu Bakar Dawood",
+          "Abu-Bakar Dawood"
+        ],
+        "url": "https://abubakardawood.github.io/",
+        "image": "https://abubakardawood.github.io/images/profile.jpg",
+        "email": "mailto:a.dawood@uwe.ac.uk",
+        "jobTitle": "Lecturer in Robotics (Robot Learning)",
+        "description": "Lecturer and researcher in robotics, specialising in soft robotics, tactile sensing, electronic skins, biomedical robotics, robot learning and intelligent robotic systems.",
+        "worksFor": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of the West of England",
+          "alternateName": "UWE Bristol",
+          "url": "https://www.uwe.ac.uk/"
+        },
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Bristol Robotics Laboratory",
+          "alternateName": "BRL",
+          "url": "https://www.bristolroboticslab.com/"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Queen Mary University of London",
+            "alternateName": "QMUL",
+            "url": "https://www.qmul.ac.uk/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "National University of Sciences and Technology",
+            "alternateName": "NUST",
+            "url": "https://nust.edu.pk/"
+          }
+        ],
+        "knowsAbout": [
+          "Robotics",
+          "Robot Learning",
+          "Soft Robotics",
+          "Tactile Sensing",
+          "Force Sensing",
+          "Electronic Skins",
+          "Biomedical Robotics",
+          "Surgical Robotics",
+          "Machine Learning",
+          "Adaptive Control",
+          "Physical Human-Robot Interaction",
+          "Biohybrid Robotics"
+        ],
+        "sameAs": [
+          "https://people.uwe.ac.uk/Person/AbuDawood",
+          "https://scholar.google.com/citations?user=AzD55VcAAAAJ&hl=en",
+          "https://orcid.org/0000-0002-1800-7919",
+          "https://openalex.org/A5048015018",
+          "https://www.researchgate.net/profile/Abu-Bakar-Dawood",
+          "https://www.linkedin.com/in/abubakardawood/",
+          "https://github.com/abubakardawood",
+          "https://x.com/DawoodAbubakar"
+        ]
+      }
+    }
+  ]
+}
+</script>
+{% elsif page.url == '/research/' or page.url == '/publications/' or page.url == '/people/' or page.url == '/teaching/' or page.url == '/news/' or page.url == '/collaborations/' %}
+{% assign abd_page_url = page.url | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": {{ abd_page_url | append: '#webpage' | jsonify }},
+  "url": {{ abd_page_url | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "inLanguage": "en-GB",
+  "isPartOf": {"@id": "https://abubakardawood.github.io/#website"},
+  "about": {"@id": "https://abubakardawood.github.io/#person"}
 }
 </script>
 {% endif %}
 
 <!-- MathJax configuration -->
-
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     TeX: {
